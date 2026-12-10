@@ -1,0 +1,22 @@
+module
+public import EpsteinPaper.Numerics.PreparedInputSharing
+public import EpsteinPaper.GlobalComparison.PreparedInputCache.Exponential.C1081
+public import EpsteinPaper.GlobalComparison.PreparedInputCache.Inverse.C0034
+public import EpsteinPaper.GlobalComparison.PreparedInputCache.Logarithm.C0034
+public import EpsteinPaper.GlobalComparison.PreparedInputCache.Power.C0034
+
+@[expose] public section
+open LeanCert.Core LeanCert.Engine EpsteinPaper.Numerics
+namespace EpsteinPaper.GlobalComparison.PreparedInputCache.Prepared.C1057
+def xInterval : IntervalRat := Exponential.C1081.xInterval
+def value : PreparedValues := { exponential := Exponential.C1081.target, power := Power.C0034.target, logarithm := Logarithm.C0034.target, inverse := Inverse.C0034.target }
+theorem checked : preparedCheck (-1 : ℚ) (anchorRateInterval 9) xInterval value
+    EpsteinPaper.GlobalComparison.PreparedInputCache.configuration = true := by
+  apply preparedCheck_of_shared_components (-1 : ℚ) (anchorRateInterval 9)
+    (IntervalRat.singleton 0) xInterval value EpsteinPaper.GlobalComparison.PreparedInputCache.configuration
+  · exact Exponential.C1081.checked
+  · exact Power.C0034.checked
+  · exact Logarithm.C0034.checked
+  · exact Inverse.C0034.checked
+end EpsteinPaper.GlobalComparison.PreparedInputCache.Prepared.C1057
+#print axioms EpsteinPaper.GlobalComparison.PreparedInputCache.Prepared.C1057.checked

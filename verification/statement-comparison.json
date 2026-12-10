@@ -1,0 +1,22 @@
+{
+  "command": [
+    "lake",
+    "env",
+    "env",
+    "LD_PRELOAD=/home/mjc249/epstein_lean_work_20261210/libepstein_import_io.so",
+    "lean",
+    "-j1",
+    "-DmaxRecDepth=1000000",
+    "-DmaxHeartbeats=0",
+    "--load-dynlib=/home/mjc249/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libLake_shared.so",
+    "--run",
+    "tools/CompareStatements.lean",
+    "comparator.json",
+    "--imports"
+  ],
+  "cwd": "/home/mjc249/epstein_lean_20261210",
+  "exit": 0,
+  "seconds": 134.169,
+  "output_sha256": "be7a8966d2af6f8d6582ed1cd01cadae35842dec99cfd173040792da3d76e09f",
+  "runtime_support": "verification/import-io.json"
+}

@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/home/mjc249/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lake",
+    "build",
+    "Solution",
+    "AxiomReport",
+    "Challenge"
+  ],
+  "cwd": "/home/mjc249/epstein_lean_20261210",
+  "environment": {
+    "LEAN_NUM_THREADS": "96",
+    "LD_PRELOAD": null
+  },
+  "own_build_artifacts_present_before": 0,
+  "started_unix": 1796926897.8347704,
+  "exit": 0,
+  "seconds": 10507.035,
+  "log_sha256": "5569867fe81946e8e97e52f696dd5c25ab87807a364792d04df68628edfedbde"
+}

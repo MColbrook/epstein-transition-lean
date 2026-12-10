@@ -1,0 +1,42 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "EpsteinPaper.reference_lattices",
+    "EpsteinPaper.fcc_parity_description",
+    "EpsteinPaper.bcc_parity_description",
+    "EpsteinPaper.dual_is_euclidean_dual",
+    "EpsteinPaper.theta_summable",
+    "EpsteinPaper.theta_poisson",
+    "EpsteinPaper.H_integrable",
+    "EpsteinPaper.H_entire",
+    "EpsteinPaper.H_real_specialization",
+    "EpsteinPaper.epsteinZeta_holomorphic",
+    "EpsteinPaper.epsteinZeta_agrees_series",
+    "EpsteinPaper.completed_real_formula",
+    "EpsteinPaper.finitePart_is_laurent_constant",
+    "EpsteinPaper.completionFactor_pos",
+    "EpsteinPaper.H_duality",
+    "EpsteinPaper.energy_class_invariance",
+    "EpsteinPaper.strain_infimum_well_defined",
+    "EpsteinPaper.strain_attainment_and_zero",
+    "EpsteinPaper.strain_duality",
+    "EpsteinPaper.strain_class_invariance",
+    "EpsteinPaper.strain_continuous",
+    "EpsteinPaper.Astar_integrable",
+    "EpsteinPaper.minimizer_classification",
+    "EpsteinPaper.finite_part_classification",
+    "EpsteinPaper.minimumEnergy_attained",
+    "EpsteinPaper.derivative_jump",
+    "EpsteinPaper.stability_upper",
+    "EpsteinPaper.stability_reflected"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {},
+  "enable_nanoda": false
+}

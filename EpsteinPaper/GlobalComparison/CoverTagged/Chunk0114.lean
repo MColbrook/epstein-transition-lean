@@ -1,0 +1,37 @@
+module
+
+public import EpsteinPaper.GlobalComparison.CoverTaggedData.Chunk0114
+public import EpsteinPaper.GlobalComparison.Cover.ErasedGeometry
+public import EpsteinPaper.GlobalComparison.ExteriorData.All
+public import EpsteinPaper.GlobalComparison.CoverGeometry.Chunk0114
+
+@[expose] public section
+
+/-! Reuses the original kernel-checked geometry; only tag transport and exact box references are checked here. -/
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+namespace EpsteinPaper.GlobalComparison.Cover.TaggedGenerated
+open Generated ExteriorGenerated
+
+theorem tagged0114_geometryShape :
+    mapTree eraseCachedGeometry taggedTree0114=mapTree eraseExteriorHint tree0114 := by rfl
+
+theorem tagged0114_references :
+    checkTree (cachedReferenceLeaf exteriorBox) box0114 taggedTree0114=true := by decide +kernel
+
+theorem tagged0114_geometry :
+    checkTree (fun B tag => checkGeometryLeaf B (cachedHint exteriorDirect exteriorReciprocal tag))
+      box0114 taggedTree0114=true := by
+  exact cached_geometry_from_erasure exteriorDirect exteriorReciprocal
+    taggedTree0114 tree0114 box0114 tagged0114_geometryShape geometry0114
+
+theorem full0114_of_cache (bank : KernelBank)
+    (hCache : ∀ e : Fin exteriorCount,
+      exteriorCheck bank (exteriorBox e) (exteriorDirect e) (exteriorReciprocal e)=true) :
+    checkTree (checkLeaf bank) box0114
+      (mapTree (cachedHint exteriorDirect exteriorReciprocal) taggedTree0114)=true := by
+  exact cachedTree_checks bank exteriorBox exteriorDirect exteriorReciprocal hCache
+    taggedTree0114 box0114 tagged0114_geometry tagged0114_references
+
+end EpsteinPaper.GlobalComparison.Cover.TaggedGenerated
+#print axioms EpsteinPaper.GlobalComparison.Cover.TaggedGenerated.full0114_of_cache

@@ -1,0 +1,250 @@
+{
+  "cwd": "/home/mjc249/epstein_lean_20261210",
+  "checked_unix": 1796937489.8702722,
+  "packages": [
+    {
+      "name": "mathlib",
+      "revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "tracked_worktree_clean": true,
+      "commands": [
+        [
+          "git",
+          "-C",
+          ".lake/packages/mathlib",
+          "rev-parse",
+          "HEAD"
+        ],
+        [
+          "git",
+          "--no-optional-locks",
+          "-C",
+          ".lake/packages/mathlib",
+          "status",
+          "--porcelain",
+          "--untracked-files=no"
+        ]
+      ],
+      "outputs": [
+        "56a005855ea17e0b0958f73ec801ae140b0a1679\n",
+        ""
+      ]
+    },
+    {
+      "name": "plausible",
+      "revision": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+      "tracked_worktree_clean": true,
+      "commands": [
+        [
+          "git",
+          "-C",
+          ".lake/packages/plausible",
+          "rev-parse",
+          "HEAD"
+        ],
+        [
+          "git",
+          "--no-optional-locks",
+          "-C",
+          ".lake/packages/plausible",
+          "status",
+          "--porcelain",
+          "--untracked-files=no"
+        ]
+      ],
+      "outputs": [
+        "dfa4f38190d07c37e315953e08b90fe2d95b3c24\n",
+        ""
+      ]
+    },
+    {
+      "name": "LeanSearchClient",
+      "revision": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+      "tracked_worktree_clean": true,
+      "commands": [
+        [
+          "git",
+          "-C",
+          ".lake/packages/LeanSearchClient",
+          "rev-parse",
+          "HEAD"
+        ],
+        [
+          "git",
+          "--no-optional-locks",
+          "-C",
+          ".lake/packages/LeanSearchClient",
+          "status",
+          "--porcelain",
+          "--untracked-files=no"
+        ]
+      ],
+      "outputs": [
+        "d6b4c7be5be75ec4917c873ac50c756dc1436372\n",
+        ""
+      ]
+    },
+    {
+      "name": "importGraph",
+      "revision": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+      "tracked_worktree_clean": true,
+      "commands": [
+        [
+          "git",
+          "-C",
+          ".lake/packages/importGraph",
+          "rev-parse",
+          "HEAD"
+        ],
+        [
+          "git",
+          "--no-optional-locks",
+          "-C",
+          ".lake/packages/importGraph",
+          "status",
+          "--porcelain",
+          "--untracked-files=no"
+        ]
+      ],
+      "outputs": [
+        "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93\n",
+        ""
+      ]
+    },
+    {
+      "name": "proofwidgets",
+      "revision": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+      "tracked_worktree_clean": true,
+      "commands": [
+        [
+          "git",
+          "-C",
+          ".lake/packages/proofwidgets",
+          "rev-parse",
+          "HEAD"
+        ],
+        [
+          "git",
+          "--no-optional-locks",
+          "-C",
+          ".lake/packages/proofwidgets",
+          "status",
+          "--porcelain",
+          "--untracked-files=no"
+        ]
+      ],
+      "outputs": [
+        "df72b022e558978a1c50264cfc4d7fec86fa8e04\n",
+        ""
+      ]
+    },
+    {
+      "name": "aesop",
+      "revision": "4a174c490d8707121c4a9290800489f105d85e07",
+      "tracked_worktree_clean": true,
+      "commands": [
+        [
+          "git",
+          "-C",
+          ".lake/packages/aesop",
+          "rev-parse",
+          "HEAD"
+        ],
+        [
+          "git",
+          "--no-optional-locks",
+          "-C",
+          ".lake/packages/aesop",
+          "status",
+          "--porcelain",
+          "--untracked-files=no"
+        ]
+      ],
+      "outputs": [
+        "4a174c490d8707121c4a9290800489f105d85e07\n",
+        ""
+      ]
+    },
+    {
+      "name": "Qq",
+      "revision": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+      "tracked_worktree_clean": true,
+      "commands": [
+        [
+          "git",
+          "-C",
+          ".lake/packages/Qq",
+          "rev-parse",
+          "HEAD"
+        ],
+        [
+          "git",
+          "--no-optional-locks",
+          "-C",
+          ".lake/packages/Qq",
+          "status",
+          "--porcelain",
+          "--untracked-files=no"
+        ]
+      ],
+      "outputs": [
+        "dce0ad79c486cb1fb504af04f953c3466b0c6db8\n",
+        ""
+      ]
+    },
+    {
+      "name": "batteries",
+      "revision": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+      "tracked_worktree_clean": true,
+      "commands": [
+        [
+          "git",
+          "-C",
+          ".lake/packages/batteries",
+          "rev-parse",
+          "HEAD"
+        ],
+        [
+          "git",
+          "--no-optional-locks",
+          "-C",
+          ".lake/packages/batteries",
+          "status",
+          "--porcelain",
+          "--untracked-files=no"
+        ]
+      ],
+      "outputs": [
+        "66e469188fe07963e5cf666c7d4433f45b8131c5\n",
+        ""
+      ]
+    },
+    {
+      "name": "Cli",
+      "revision": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+      "tracked_worktree_clean": true,
+      "commands": [
+        [
+          "git",
+          "-C",
+          ".lake/packages/Cli",
+          "rev-parse",
+          "HEAD"
+        ],
+        [
+          "git",
+          "--no-optional-locks",
+          "-C",
+          ".lake/packages/Cli",
+          "status",
+          "--porcelain",
+          "--untracked-files=no"
+        ]
+      ],
+      "outputs": [
+        "c24fe6078c630e89b489bffe59b3e20ac30d12c8\n",
+        ""
+      ]
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,13 @@
+{
+  "command": [
+    "lake",
+    "build",
+    "Solution",
+    "AxiomReport",
+    "Challenge"
+  ],
+  "cwd": "/home/mjc249/epstein_lean_20261210",
+  "exit": 0,
+  "seconds": 27.185,
+  "output_sha256": "ee1b50b4c9b320a89bd4d9a1320803a2bdb707b1d26228fa34c469b2491db2aa"
+}

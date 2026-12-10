@@ -1,0 +1,150 @@
+{
+  "main_theorems": 28,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "reports": {
+    "EpsteinPaper.reference_lattices": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.fcc_parity_description": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.bcc_parity_description": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.dual_is_euclidean_dual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.theta_summable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.theta_poisson": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.H_integrable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.H_entire": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.H_real_specialization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.epsteinZeta_holomorphic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.epsteinZeta_agrees_series": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.completed_real_formula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.finitePart_is_laurent_constant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.completionFactor_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.H_duality": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.energy_class_invariance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.strain_infimum_well_defined": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.strain_attainment_and_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.strain_duality": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.strain_class_invariance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.strain_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.Astar_integrable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.minimizer_classification": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.finite_part_classification": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.minimumEnergy_attained": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.derivative_jump": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.stability_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "EpsteinPaper.stability_reflected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

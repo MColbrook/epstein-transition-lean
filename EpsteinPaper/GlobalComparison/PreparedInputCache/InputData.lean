@@ -1,0 +1,9 @@
+module
+public import EpsteinPaper.GlobalComparison.PreparedInputCache.InputData.Values.C000
+public import EpsteinPaper.GlobalComparison.PreparedInputCache.InputData.Values.C001
+public import EpsteinPaper.GlobalComparison.PreparedInputCache.InputData.Values.C002
+public import EpsteinPaper.GlobalComparison.PreparedInputCache.InputData.Values.C003
+public import EpsteinPaper.GlobalComparison.PreparedInputCache.InputData.Values.C004
+public import EpsteinPaper.GlobalComparison.PreparedInputCache.InputData.Values.C005
+public import EpsteinPaper.GlobalComparison.PreparedInputCache.InputData.Values.C006
+public import EpsteinPaper.GlobalComparison.PreparedInputCache.InputData.Values.C007

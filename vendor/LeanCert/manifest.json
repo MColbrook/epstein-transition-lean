@@ -1,0 +1,128 @@
+{
+  "upstream": "https://github.com/alerad/leancert",
+  "commit": "d3e7f686eb6bfdcbb987eeb931c0bab953e8f43e",
+  "license": "Apache-2.0",
+  "source_adaptations": "Module visibility for Lean 4.35.0 and neutral comment wording",
+  "modules": [
+    {
+      "module": "LeanCert.Core.DerivativeIntervals",
+      "path": "LeanCert/Core/DerivativeIntervals.lean",
+      "sha256": "7297295b00e5f219d7a114683aa31995988bfa5382d49fc0d6137151b9cca3b2"
+    },
+    {
+      "module": "LeanCert.Core.Dyadic",
+      "path": "LeanCert/Core/Dyadic.lean",
+      "sha256": "5ab8d5472a544130acc54f946fa5f8d394e085b220f0e40b652f30e30f6e31db"
+    },
+    {
+      "module": "LeanCert.Core.Expr",
+      "path": "LeanCert/Core/Expr.lean",
+      "sha256": "ec0e9a6fbc4c852a360e63ab4f6e2d503863a888acf121ed2a6eb319c1a72767"
+    },
+    {
+      "module": "LeanCert.Core.Interval",
+      "path": "LeanCert/Core/Interval.lean",
+      "sha256": "3f2343836cd10ab97bc2e83bd6bde14d4d49bcef1fb42dce62478142852a7ce4"
+    },
+    {
+      "module": "LeanCert.Core.IntervalDyadic",
+      "path": "LeanCert/Core/IntervalDyadic.lean",
+      "sha256": "bd2acc05d99d70e4c6f388c5311ec28e3aab1bed05804a960b64ba700e73befa"
+    },
+    {
+      "module": "LeanCert.Core.IntervalRat.Basic",
+      "path": "LeanCert/Core/IntervalRat/Basic.lean",
+      "sha256": "51da55e7326d14f5a3594825bf197420dce61f73243103d91c053dc680ae20ec"
+    },
+    {
+      "module": "LeanCert.Core.IntervalRat.LogReduction",
+      "path": "LeanCert/Core/IntervalRat/LogReduction.lean",
+      "sha256": "6cf53ee11355135fc00684d5c839188f9874f6a33857dc50181caca5712e0888"
+    },
+    {
+      "module": "LeanCert.Core.IntervalRat.Taylor",
+      "path": "LeanCert/Core/IntervalRat/Taylor.lean",
+      "sha256": "075aea28ab371c17dd537a73cc3b21119c5edda3cca1f25d37cc07033823fc89"
+    },
+    {
+      "module": "LeanCert.Core.IntervalRat.Transcendental",
+      "path": "LeanCert/Core/IntervalRat/Transcendental.lean",
+      "sha256": "c2130e26c93eb964375204705e0611e5b3f1ea5394bfce4de866d0e2b2b9f885"
+    },
+    {
+      "module": "LeanCert.Core.IntervalRat.TrigReduced",
+      "path": "LeanCert/Core/IntervalRat/TrigReduced.lean",
+      "sha256": "a2d9cbf4e65d29219216b820f45e25e7f7d5fb6c0bba4d4c0d350de6006615f4"
+    },
+    {
+      "module": "LeanCert.Core.IntervalReal",
+      "path": "LeanCert/Core/IntervalReal.lean",
+      "sha256": "30e1c860bee750c61a18447658286c3c2ce770524ec530d39aecec6bbd9dd0fe"
+    },
+    {
+      "module": "LeanCert.Core.IntervalRealEndpoints",
+      "path": "LeanCert/Core/IntervalRealEndpoints.lean",
+      "sha256": "a31edd99e1ad0ff24412b1c73226b12566ba3009cf5ecb25d0cebeddfc7622df"
+    },
+    {
+      "module": "LeanCert.Core.Support",
+      "path": "LeanCert/Core/Support.lean",
+      "sha256": "f33ba4dfea44fc9bb58dcd681b1192fe3bbb5db0f72a93c4c3dffe29ce7fc1f4"
+    },
+    {
+      "module": "LeanCert.Core.Taylor",
+      "path": "LeanCert/Core/Taylor.lean",
+      "sha256": "ccae18bca4e94d78123a8bae6199f0c83b78973e621e72c33a73f8748a5aed7d"
+    },
+    {
+      "module": "LeanCert.Core.TrigReduction",
+      "path": "LeanCert/Core/TrigReduction.lean",
+      "sha256": "5c4d73e48a881c35b5bdfafb9b4ffef0173411a45305b76760bc686a245b6e5e"
+    },
+    {
+      "module": "LeanCert.Engine.Algebra.QPoly",
+      "path": "LeanCert/Engine/Algebra/QPoly.lean",
+      "sha256": "24e2232688a8bd5b5cafef2122dac029694c2b6a707bba02e44163653f7d4c6c"
+    },
+    {
+      "module": "LeanCert.Engine.Algebra.QPolyIntegral",
+      "path": "LeanCert/Engine/Algebra/QPolyIntegral.lean",
+      "sha256": "2f2b44fabbf69df6259a9ca343cf70d2a2b9ef8459e022974d23faa4e6b969be"
+    },
+    {
+      "module": "LeanCert.Engine.Bounds.Lemmas",
+      "path": "LeanCert/Engine/Bounds/Lemmas.lean",
+      "sha256": "e7ab80c343d292182ab6a60f4b3de7f428c10c1486ea234e8146f2ff331481b2"
+    },
+    {
+      "module": "LeanCert.Engine.Eval.Core",
+      "path": "LeanCert/Engine/Eval/Core.lean",
+      "sha256": "42d558c8214a52c7e75509b7d74c9ab4d13b44be2fc26c9dcc5dd592cdcb0b3d"
+    },
+    {
+      "module": "LeanCert.Engine.Eval.Extended",
+      "path": "LeanCert/Engine/Eval/Extended.lean",
+      "sha256": "858f3957854001ef28c935419a3e75ecd679b6473073e19fb306bb2f95185db5"
+    },
+    {
+      "module": "LeanCert.Engine.Eval.Result",
+      "path": "LeanCert/Engine/Eval/Result.lean",
+      "sha256": "fe078188752b8ec06cb22806236404b3ce77ef540eefadb377977eb513c13fc2"
+    },
+    {
+      "module": "LeanCert.Engine.Integrate",
+      "path": "LeanCert/Engine/Integrate.lean",
+      "sha256": "dc246dc2f1b7faa5ae8114af1fb5169c58f1d455652c938616db258f94565780"
+    },
+    {
+      "module": "LeanCert.Engine.IntervalEval",
+      "path": "LeanCert/Engine/IntervalEval.lean",
+      "sha256": "9f34af44e923ef673eb45406603ea8ee1191708bb5296ecb4bb07d21098d561f"
+    },
+    {
+      "module": "LeanCert.Engine.IntervalEvalDyadic",
+      "path": "LeanCert/Engine/IntervalEvalDyadic.lean",
+      "sha256": "22982caf39f167b85fc5ac5f168fb269ee5b57fe736bbcd5d308d5f9524765e3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "lean": {
+    "command": [
+      "/home/mjc249/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+      "--version"
+    ],
+    "output": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38"
+  },
+  "lake": {
+    "command": [
+      "/home/mjc249/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lake",
+      "--version"
+    ],
+    "output": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "sha256": "8ba83c98f76562d03b8dbc33f1057151ba6cbb121679dde76b2260ccc90495e1"
+  }
+}

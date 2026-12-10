@@ -1,0 +1,15 @@
+{
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DmaxRecDepth=1000000",
+    "-DmaxHeartbeats=0",
+    "AxiomReport.lean"
+  ],
+  "cwd": "/home/mjc249/epstein_lean_20261210",
+  "exit": 0,
+  "seconds": 9.042,
+  "output_sha256": "7fc4ee17f1bc42c86facf498442148ca373a7e4be2bb14e00a7299705a8bc63e"
+}

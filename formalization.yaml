@@ -1,0 +1,92 @@
+version: v0.4
+project:
+  name: The FCC–BCC transition for the three-dimensional Epstein zeta function
+  description: 'Lean formalisation of 28 principal declarations for all unit-covolume Euclidean
+    three-dimensional lattices: full theta and zeta representations, Laurent finite part,
+    minimiser/equality classification, analytic branches, exact derivative jump and both quantitative
+    strain stability branches. Fresh Lean checking and the full 28-target API statement/definition
+    and axiom check are complete.'
+  authors:
+  - Matthew J. Colbrook
+  responsible_maintainers:
+  - Matthew J. Colbrook
+  license: Apache-2.0
+sources:
+- title: The FCC–BCC transition for the three-dimensional Epstein zeta function
+  authors:
+  - Matthew J. Colbrook
+  type: paper
+  relationship: formalizes
+  note: The mathematical source has SHA-256 949de68fe8643a6db3ea6f23a5afb663652f77aa24e038dabda33a384bf1964a.
+    The cover letter is excluded. Principal conclusions retain the complete lattice domain,
+    constants, equality cases and endpoint conditions.
+- title: Computational certificate for the FCC–BCC transition
+  authors:
+  - Matthew J. Colbrook
+  type: other
+  id: https://github.com/MColbrook/epstein-transition-certificate/tree/446888f30f7f00a8924d309af8c8c3d787fb8d13
+  relationship: background
+  note: Provides candidate vectors, subdivisions and numerical data; program execution is
+    not proof evidence.
+related_formalizations:
+- id: https://github.com/leanprover-community/mathlib4/tree/56a005855ea17e0b0958f73ec801ae140b0a1679
+  relationship: builds-on
+  note: Specific theorem, source and author credits are retained in REUSE.md and source comments.
+- id: https://github.com/alerad/leancert/tree/d3e7f686eb6bfdcbb987eeb931c0bab953e8f43e
+  relationship: builds-on
+  note: 24 attributed ordinary source modules provide verified interval, polynomial and Taylor
+    infrastructure.
+environment:
+  lean_toolchain: leanprover/lean4:v4.35.0
+  lean_commit: eb6cafb7290e8bd5f2937522d8d804f58f02bafc
+  mathlib_commit: 56a005855ea17e0b0958f73ec801ae140b0a1679
+  leancert_upstream_commit: d3e7f686eb6bfdcbb987eeb931c0bab953e8f43e
+  Git_dependency_count: 9
+  vendored_LeanCert_module_count: 24
+  dependency_manifest: lake-manifest.json
+  dependency_revision_table: docs/VERIFICATION.md
+status:
+  scope: The 28 full intended declarations and scope limits are specified in docs/MATHEMATICS.md.
+  permitted_axioms:
+  - Classical.choice
+  - Quot.sound
+  - propext
+  intended_proof_requirements: No sorry-supported solution, unproved custom axiom or native-execution
+    trust.
+  lean_checking: passed
+  commands_and_output: docs/VERIFICATION.md
+  principal_target_count: 28
+  checking_methods:
+  - Fresh Lean checking
+  - Lake.Check.compareAt and Lake.Check.checkAxioms
+  separate_kernel_replay: false
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI Codex model family; exact serving variants are not fully recorded
+    framework: OpenAI Codex
+    tool_setup: Material AI proof construction, numerical candidate generation, proof-producing
+      tactics, Lean soundness proofs and separate AI reviews.
+  notes: AI contributions are disclosed as automation. Numerical candidate generation supplies
+    data; kernel-checked inclusions and soundness proofs supply the proof evidence. AI reviews
+    are not human peer review and disclose overlap between reviewer and proof authorship.
+    The API comparison alone uses process-local module-import I/O to select Lean's same-byte
+    read/relocation fallback. Mathematical build and axiom-report commands are unpreloaded;
+    no mathematical proof trust or host setting is changed.
+fidelity:
+  divergences: The 28 principal conclusions retain their full intended scope. The proof uses
+    a sufficient local estimate at radius 7/128 with coefficient 1/1000. Printed T06 at radius
+    1/5 with constants 0.0038 and 0.00024, and standalone printed T10 in its full original
+    threshold/strict-gap/local-membership form, are not established. Original program semantics,
+    the printed complex-Cauchy/cutoff-140/48-cell/sharp-table bundles, and the physical thermodynamic
+    or general-point-configuration interpretations are outside the stated scope. Details are
+    in docs/MATHEMATICS.md.
+review:
+  status: Human statement review; AI construction/reviews; fresh Lean and API statement/definition
+    plus axiom checks completed.
+  human_statement_review: Matthew J. Colbrook, the human author, checked the Lean statements.
+  human_statement_review_scope: Human statement review only; no human proof/certificate endorsement
+    is asserted.
+  AI_review_scope: Separate AI reviews are identified as AI work with authorship limits; they
+    are not human peer review.

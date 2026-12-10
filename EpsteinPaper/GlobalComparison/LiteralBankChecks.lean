@@ -1,0 +1,1264 @@
+module
+
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0640
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0639
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0638
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0637
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0636
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0635
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0634
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0633
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0632
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0631
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0630
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0629
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0628
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0627
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0626
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0625
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0624
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0623
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0622
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0621
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0620
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0619
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0618
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0617
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0616
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0615
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0614
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0613
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0612
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0611
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0610
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0609
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0608
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0607
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0606
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0605
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0604
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0603
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0602
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0601
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0600
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0599
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0598
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0597
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0596
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0595
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0594
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0593
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0592
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0591
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0590
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0589
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0588
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0587
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0586
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0585
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0584
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0583
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0582
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0581
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0580
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0579
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0578
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0577
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0576
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0575
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0574
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0573
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0572
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0571
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0570
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0569
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0568
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0567
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0566
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0565
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0564
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0563
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0562
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0561
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0560
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0559
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0558
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0557
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0556
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0555
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0554
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0553
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0552
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0551
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0550
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0549
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0548
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0547
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0546
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0545
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0544
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0543
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0542
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0541
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0540
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0539
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0538
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0537
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0536
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0535
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0534
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0533
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0532
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0531
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0530
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0529
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0528
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0527
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0526
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0525
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0524
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0523
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0522
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0521
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0520
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0519
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0518
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0517
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0516
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0515
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0514
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0513
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0512
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0511
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0510
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0509
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0508
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0507
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0506
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0505
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0504
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0503
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0502
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0501
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0500
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0499
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0498
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0497
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0496
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0495
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0494
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0493
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0492
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0491
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0490
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0489
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0488
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0487
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0486
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0485
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0484
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0483
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0482
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0481
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0480
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0479
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0478
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0477
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0476
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0475
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0474
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0473
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0472
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0471
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0470
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0469
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0468
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0467
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0466
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0465
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0464
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0463
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0462
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0461
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0460
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0459
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0458
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0457
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0456
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0455
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0454
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0453
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0452
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0451
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0450
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0449
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0448
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0447
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0446
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0445
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0444
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0443
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0442
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0441
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0440
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0439
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0438
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0437
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0436
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0435
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0434
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0433
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0432
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0431
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0430
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0429
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0428
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0427
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0426
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0425
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0424
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0423
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0422
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0421
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0420
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0419
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0418
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0417
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0416
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0415
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0414
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0413
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0412
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0411
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0410
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0409
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0408
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0407
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0406
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0405
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0404
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0403
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0402
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0401
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0400
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0399
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0398
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0397
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0396
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0395
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0394
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0393
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0392
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0391
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0390
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0389
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0388
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0387
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0386
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0385
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0384
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0383
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0382
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0381
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0380
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0379
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0378
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0377
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0376
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0375
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0374
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0373
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0372
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0371
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0370
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0369
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0368
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0367
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0366
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0365
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0364
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0363
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0362
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0361
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0360
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0359
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0358
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0357
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0356
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0355
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0354
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0353
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0352
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0351
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0350
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0349
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0348
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0347
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0346
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0345
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0344
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0343
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0342
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0341
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0340
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0339
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0338
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0337
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0336
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0335
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0334
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0333
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0332
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0331
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0330
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0329
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0328
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0327
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0326
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0325
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0324
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0323
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0322
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0321
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0320
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0319
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0318
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0317
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0316
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0315
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0314
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0313
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0312
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0311
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0310
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0309
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0308
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0307
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0306
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0305
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0304
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0303
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0302
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0301
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0300
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0299
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0298
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0297
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0296
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0295
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0294
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0293
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0292
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0291
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0290
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0289
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0288
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0287
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0286
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0285
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0284
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0283
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0282
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0281
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0280
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0279
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0278
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0277
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0276
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0275
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0274
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0273
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0272
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0271
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0270
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0269
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0268
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0267
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0266
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0265
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0264
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0263
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0262
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0261
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0260
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0259
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0258
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0257
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0256
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0255
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0254
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0253
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0252
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0251
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0250
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0249
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0248
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0247
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0246
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0245
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0244
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0243
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0242
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0241
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0240
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0239
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0238
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0237
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0236
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0235
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0234
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0233
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0232
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0231
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0230
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0229
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0228
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0227
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0226
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0225
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0224
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0223
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0222
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0221
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0220
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0219
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0218
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0217
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0216
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0215
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0214
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0213
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0212
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0211
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0210
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0209
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0208
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0207
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0206
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0205
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0204
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0203
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0202
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0201
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0200
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0199
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0198
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0197
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0196
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0195
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0194
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0193
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0192
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0191
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0190
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0189
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0188
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0187
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0186
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0185
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0184
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0183
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0182
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0181
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0180
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0179
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0178
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0177
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0176
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0175
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0174
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0173
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0172
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0171
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0170
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0169
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0168
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0167
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0166
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0165
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0164
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0163
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0162
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0161
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0160
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0159
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0158
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0157
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0156
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0155
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0154
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0153
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0152
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0151
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0150
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0149
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0148
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0147
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0146
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0145
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0144
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0143
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0142
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0141
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0140
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0139
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0138
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0137
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0136
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0135
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0134
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0133
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0132
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0131
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0130
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0129
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0128
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0127
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0126
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0125
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0124
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0123
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0122
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0121
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0120
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0119
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0118
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0117
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0116
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0115
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0114
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0113
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0112
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0111
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0110
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0109
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0108
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0107
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0106
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0105
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0104
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0103
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0102
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0101
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0100
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0099
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0098
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0097
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0096
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0095
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0094
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0093
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0092
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0091
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0090
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0089
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0088
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0087
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0086
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0085
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0084
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0083
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0082
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0081
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0080
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0079
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0078
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0077
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0076
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0075
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0074
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0073
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0072
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0071
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0070
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0069
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0068
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0067
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0066
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0065
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0064
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0063
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0062
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0061
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0060
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0059
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0058
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0057
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0056
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0055
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0054
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0053
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0052
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0051
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0050
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0049
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0048
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0047
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0046
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0045
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0044
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0043
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0042
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0041
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0040
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0039
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0038
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0037
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0036
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0035
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0034
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0033
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0032
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0031
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0030
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0029
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0028
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0027
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0026
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0025
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0024
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0023
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0022
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0021
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0020
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0019
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0018
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0017
+public import EpsteinPaper.GlobalComparison.LiteralBankChecks.C0016
+
+@[expose] public section
+set_option maxHeartbeats 0
+set_option maxRecDepth 1000000
+namespace EpsteinPaper.GlobalComparison.LiteralBankChecks
+open LiteralRows
+theorem chunks_checked (chunk : Fin 625) (side : Fin 2) (i : Fin 17)
+    (k : Fin (pointCount (16+chunk.val))) :
+    entryCheck side i (point (16+chunk.val) k)=true := by
+  fin_cases chunk
+  · exact C0016.checked side i k
+  · exact C0017.checked side i k
+  · exact C0018.checked side i k
+  · exact C0019.checked side i k
+  · exact C0020.checked side i k
+  · exact C0021.checked side i k
+  · exact C0022.checked side i k
+  · exact C0023.checked side i k
+  · exact C0024.checked side i k
+  · exact C0025.checked side i k
+  · exact C0026.checked side i k
+  · exact C0027.checked side i k
+  · exact C0028.checked side i k
+  · exact C0029.checked side i k
+  · exact C0030.checked side i k
+  · exact C0031.checked side i k
+  · exact C0032.checked side i k
+  · exact C0033.checked side i k
+  · exact C0034.checked side i k
+  · exact C0035.checked side i k
+  · exact C0036.checked side i k
+  · exact C0037.checked side i k
+  · exact C0038.checked side i k
+  · exact C0039.checked side i k
+  · exact C0040.checked side i k
+  · exact C0041.checked side i k
+  · exact C0042.checked side i k
+  · exact C0043.checked side i k
+  · exact C0044.checked side i k
+  · exact C0045.checked side i k
+  · exact C0046.checked side i k
+  · exact C0047.checked side i k
+  · exact C0048.checked side i k
+  · exact C0049.checked side i k
+  · exact C0050.checked side i k
+  · exact C0051.checked side i k
+  · exact C0052.checked side i k
+  · exact C0053.checked side i k
+  · exact C0054.checked side i k
+  · exact C0055.checked side i k
+  · exact C0056.checked side i k
+  · exact C0057.checked side i k
+  · exact C0058.checked side i k
+  · exact C0059.checked side i k
+  · exact C0060.checked side i k
+  · exact C0061.checked side i k
+  · exact C0062.checked side i k
+  · exact C0063.checked side i k
+  · exact C0064.checked side i k
+  · exact C0065.checked side i k
+  · exact C0066.checked side i k
+  · exact C0067.checked side i k
+  · exact C0068.checked side i k
+  · exact C0069.checked side i k
+  · exact C0070.checked side i k
+  · exact C0071.checked side i k
+  · exact C0072.checked side i k
+  · exact C0073.checked side i k
+  · exact C0074.checked side i k
+  · exact C0075.checked side i k
+  · exact C0076.checked side i k
+  · exact C0077.checked side i k
+  · exact C0078.checked side i k
+  · exact C0079.checked side i k
+  · exact C0080.checked side i k
+  · exact C0081.checked side i k
+  · exact C0082.checked side i k
+  · exact C0083.checked side i k
+  · exact C0084.checked side i k
+  · exact C0085.checked side i k
+  · exact C0086.checked side i k
+  · exact C0087.checked side i k
+  · exact C0088.checked side i k
+  · exact C0089.checked side i k
+  · exact C0090.checked side i k
+  · exact C0091.checked side i k
+  · exact C0092.checked side i k
+  · exact C0093.checked side i k
+  · exact C0094.checked side i k
+  · exact C0095.checked side i k
+  · exact C0096.checked side i k
+  · exact C0097.checked side i k
+  · exact C0098.checked side i k
+  · exact C0099.checked side i k
+  · exact C0100.checked side i k
+  · exact C0101.checked side i k
+  · exact C0102.checked side i k
+  · exact C0103.checked side i k
+  · exact C0104.checked side i k
+  · exact C0105.checked side i k
+  · exact C0106.checked side i k
+  · exact C0107.checked side i k
+  · exact C0108.checked side i k
+  · exact C0109.checked side i k
+  · exact C0110.checked side i k
+  · exact C0111.checked side i k
+  · exact C0112.checked side i k
+  · exact C0113.checked side i k
+  · exact C0114.checked side i k
+  · exact C0115.checked side i k
+  · exact C0116.checked side i k
+  · exact C0117.checked side i k
+  · exact C0118.checked side i k
+  · exact C0119.checked side i k
+  · exact C0120.checked side i k
+  · exact C0121.checked side i k
+  · exact C0122.checked side i k
+  · exact C0123.checked side i k
+  · exact C0124.checked side i k
+  · exact C0125.checked side i k
+  · exact C0126.checked side i k
+  · exact C0127.checked side i k
+  · exact C0128.checked side i k
+  · exact C0129.checked side i k
+  · exact C0130.checked side i k
+  · exact C0131.checked side i k
+  · exact C0132.checked side i k
+  · exact C0133.checked side i k
+  · exact C0134.checked side i k
+  · exact C0135.checked side i k
+  · exact C0136.checked side i k
+  · exact C0137.checked side i k
+  · exact C0138.checked side i k
+  · exact C0139.checked side i k
+  · exact C0140.checked side i k
+  · exact C0141.checked side i k
+  · exact C0142.checked side i k
+  · exact C0143.checked side i k
+  · exact C0144.checked side i k
+  · exact C0145.checked side i k
+  · exact C0146.checked side i k
+  · exact C0147.checked side i k
+  · exact C0148.checked side i k
+  · exact C0149.checked side i k
+  · exact C0150.checked side i k
+  · exact C0151.checked side i k
+  · exact C0152.checked side i k
+  · exact C0153.checked side i k
+  · exact C0154.checked side i k
+  · exact C0155.checked side i k
+  · exact C0156.checked side i k
+  · exact C0157.checked side i k
+  · exact C0158.checked side i k
+  · exact C0159.checked side i k
+  · exact C0160.checked side i k
+  · exact C0161.checked side i k
+  · exact C0162.checked side i k
+  · exact C0163.checked side i k
+  · exact C0164.checked side i k
+  · exact C0165.checked side i k
+  · exact C0166.checked side i k
+  · exact C0167.checked side i k
+  · exact C0168.checked side i k
+  · exact C0169.checked side i k
+  · exact C0170.checked side i k
+  · exact C0171.checked side i k
+  · exact C0172.checked side i k
+  · exact C0173.checked side i k
+  · exact C0174.checked side i k
+  · exact C0175.checked side i k
+  · exact C0176.checked side i k
+  · exact C0177.checked side i k
+  · exact C0178.checked side i k
+  · exact C0179.checked side i k
+  · exact C0180.checked side i k
+  · exact C0181.checked side i k
+  · exact C0182.checked side i k
+  · exact C0183.checked side i k
+  · exact C0184.checked side i k
+  · exact C0185.checked side i k
+  · exact C0186.checked side i k
+  · exact C0187.checked side i k
+  · exact C0188.checked side i k
+  · exact C0189.checked side i k
+  · exact C0190.checked side i k
+  · exact C0191.checked side i k
+  · exact C0192.checked side i k
+  · exact C0193.checked side i k
+  · exact C0194.checked side i k
+  · exact C0195.checked side i k
+  · exact C0196.checked side i k
+  · exact C0197.checked side i k
+  · exact C0198.checked side i k
+  · exact C0199.checked side i k
+  · exact C0200.checked side i k
+  · exact C0201.checked side i k
+  · exact C0202.checked side i k
+  · exact C0203.checked side i k
+  · exact C0204.checked side i k
+  · exact C0205.checked side i k
+  · exact C0206.checked side i k
+  · exact C0207.checked side i k
+  · exact C0208.checked side i k
+  · exact C0209.checked side i k
+  · exact C0210.checked side i k
+  · exact C0211.checked side i k
+  · exact C0212.checked side i k
+  · exact C0213.checked side i k
+  · exact C0214.checked side i k
+  · exact C0215.checked side i k
+  · exact C0216.checked side i k
+  · exact C0217.checked side i k
+  · exact C0218.checked side i k
+  · exact C0219.checked side i k
+  · exact C0220.checked side i k
+  · exact C0221.checked side i k
+  · exact C0222.checked side i k
+  · exact C0223.checked side i k
+  · exact C0224.checked side i k
+  · exact C0225.checked side i k
+  · exact C0226.checked side i k
+  · exact C0227.checked side i k
+  · exact C0228.checked side i k
+  · exact C0229.checked side i k
+  · exact C0230.checked side i k
+  · exact C0231.checked side i k
+  · exact C0232.checked side i k
+  · exact C0233.checked side i k
+  · exact C0234.checked side i k
+  · exact C0235.checked side i k
+  · exact C0236.checked side i k
+  · exact C0237.checked side i k
+  · exact C0238.checked side i k
+  · exact C0239.checked side i k
+  · exact C0240.checked side i k
+  · exact C0241.checked side i k
+  · exact C0242.checked side i k
+  · exact C0243.checked side i k
+  · exact C0244.checked side i k
+  · exact C0245.checked side i k
+  · exact C0246.checked side i k
+  · exact C0247.checked side i k
+  · exact C0248.checked side i k
+  · exact C0249.checked side i k
+  · exact C0250.checked side i k
+  · exact C0251.checked side i k
+  · exact C0252.checked side i k
+  · exact C0253.checked side i k
+  · exact C0254.checked side i k
+  · exact C0255.checked side i k
+  · exact C0256.checked side i k
+  · exact C0257.checked side i k
+  · exact C0258.checked side i k
+  · exact C0259.checked side i k
+  · exact C0260.checked side i k
+  · exact C0261.checked side i k
+  · exact C0262.checked side i k
+  · exact C0263.checked side i k
+  · exact C0264.checked side i k
+  · exact C0265.checked side i k
+  · exact C0266.checked side i k
+  · exact C0267.checked side i k
+  · exact C0268.checked side i k
+  · exact C0269.checked side i k
+  · exact C0270.checked side i k
+  · exact C0271.checked side i k
+  · exact C0272.checked side i k
+  · exact C0273.checked side i k
+  · exact C0274.checked side i k
+  · exact C0275.checked side i k
+  · exact C0276.checked side i k
+  · exact C0277.checked side i k
+  · exact C0278.checked side i k
+  · exact C0279.checked side i k
+  · exact C0280.checked side i k
+  · exact C0281.checked side i k
+  · exact C0282.checked side i k
+  · exact C0283.checked side i k
+  · exact C0284.checked side i k
+  · exact C0285.checked side i k
+  · exact C0286.checked side i k
+  · exact C0287.checked side i k
+  · exact C0288.checked side i k
+  · exact C0289.checked side i k
+  · exact C0290.checked side i k
+  · exact C0291.checked side i k
+  · exact C0292.checked side i k
+  · exact C0293.checked side i k
+  · exact C0294.checked side i k
+  · exact C0295.checked side i k
+  · exact C0296.checked side i k
+  · exact C0297.checked side i k
+  · exact C0298.checked side i k
+  · exact C0299.checked side i k
+  · exact C0300.checked side i k
+  · exact C0301.checked side i k
+  · exact C0302.checked side i k
+  · exact C0303.checked side i k
+  · exact C0304.checked side i k
+  · exact C0305.checked side i k
+  · exact C0306.checked side i k
+  · exact C0307.checked side i k
+  · exact C0308.checked side i k
+  · exact C0309.checked side i k
+  · exact C0310.checked side i k
+  · exact C0311.checked side i k
+  · exact C0312.checked side i k
+  · exact C0313.checked side i k
+  · exact C0314.checked side i k
+  · exact C0315.checked side i k
+  · exact C0316.checked side i k
+  · exact C0317.checked side i k
+  · exact C0318.checked side i k
+  · exact C0319.checked side i k
+  · exact C0320.checked side i k
+  · exact C0321.checked side i k
+  · exact C0322.checked side i k
+  · exact C0323.checked side i k
+  · exact C0324.checked side i k
+  · exact C0325.checked side i k
+  · exact C0326.checked side i k
+  · exact C0327.checked side i k
+  · exact C0328.checked side i k
+  · exact C0329.checked side i k
+  · exact C0330.checked side i k
+  · exact C0331.checked side i k
+  · exact C0332.checked side i k
+  · exact C0333.checked side i k
+  · exact C0334.checked side i k
+  · exact C0335.checked side i k
+  · exact C0336.checked side i k
+  · exact C0337.checked side i k
+  · exact C0338.checked side i k
+  · exact C0339.checked side i k
+  · exact C0340.checked side i k
+  · exact C0341.checked side i k
+  · exact C0342.checked side i k
+  · exact C0343.checked side i k
+  · exact C0344.checked side i k
+  · exact C0345.checked side i k
+  · exact C0346.checked side i k
+  · exact C0347.checked side i k
+  · exact C0348.checked side i k
+  · exact C0349.checked side i k
+  · exact C0350.checked side i k
+  · exact C0351.checked side i k
+  · exact C0352.checked side i k
+  · exact C0353.checked side i k
+  · exact C0354.checked side i k
+  · exact C0355.checked side i k
+  · exact C0356.checked side i k
+  · exact C0357.checked side i k
+  · exact C0358.checked side i k
+  · exact C0359.checked side i k
+  · exact C0360.checked side i k
+  · exact C0361.checked side i k
+  · exact C0362.checked side i k
+  · exact C0363.checked side i k
+  · exact C0364.checked side i k
+  · exact C0365.checked side i k
+  · exact C0366.checked side i k
+  · exact C0367.checked side i k
+  · exact C0368.checked side i k
+  · exact C0369.checked side i k
+  · exact C0370.checked side i k
+  · exact C0371.checked side i k
+  · exact C0372.checked side i k
+  · exact C0373.checked side i k
+  · exact C0374.checked side i k
+  · exact C0375.checked side i k
+  · exact C0376.checked side i k
+  · exact C0377.checked side i k
+  · exact C0378.checked side i k
+  · exact C0379.checked side i k
+  · exact C0380.checked side i k
+  · exact C0381.checked side i k
+  · exact C0382.checked side i k
+  · exact C0383.checked side i k
+  · exact C0384.checked side i k
+  · exact C0385.checked side i k
+  · exact C0386.checked side i k
+  · exact C0387.checked side i k
+  · exact C0388.checked side i k
+  · exact C0389.checked side i k
+  · exact C0390.checked side i k
+  · exact C0391.checked side i k
+  · exact C0392.checked side i k
+  · exact C0393.checked side i k
+  · exact C0394.checked side i k
+  · exact C0395.checked side i k
+  · exact C0396.checked side i k
+  · exact C0397.checked side i k
+  · exact C0398.checked side i k
+  · exact C0399.checked side i k
+  · exact C0400.checked side i k
+  · exact C0401.checked side i k
+  · exact C0402.checked side i k
+  · exact C0403.checked side i k
+  · exact C0404.checked side i k
+  · exact C0405.checked side i k
+  · exact C0406.checked side i k
+  · exact C0407.checked side i k
+  · exact C0408.checked side i k
+  · exact C0409.checked side i k
+  · exact C0410.checked side i k
+  · exact C0411.checked side i k
+  · exact C0412.checked side i k
+  · exact C0413.checked side i k
+  · exact C0414.checked side i k
+  · exact C0415.checked side i k
+  · exact C0416.checked side i k
+  · exact C0417.checked side i k
+  · exact C0418.checked side i k
+  · exact C0419.checked side i k
+  · exact C0420.checked side i k
+  · exact C0421.checked side i k
+  · exact C0422.checked side i k
+  · exact C0423.checked side i k
+  · exact C0424.checked side i k
+  · exact C0425.checked side i k
+  · exact C0426.checked side i k
+  · exact C0427.checked side i k
+  · exact C0428.checked side i k
+  · exact C0429.checked side i k
+  · exact C0430.checked side i k
+  · exact C0431.checked side i k
+  · exact C0432.checked side i k
+  · exact C0433.checked side i k
+  · exact C0434.checked side i k
+  · exact C0435.checked side i k
+  · exact C0436.checked side i k
+  · exact C0437.checked side i k
+  · exact C0438.checked side i k
+  · exact C0439.checked side i k
+  · exact C0440.checked side i k
+  · exact C0441.checked side i k
+  · exact C0442.checked side i k
+  · exact C0443.checked side i k
+  · exact C0444.checked side i k
+  · exact C0445.checked side i k
+  · exact C0446.checked side i k
+  · exact C0447.checked side i k
+  · exact C0448.checked side i k
+  · exact C0449.checked side i k
+  · exact C0450.checked side i k
+  · exact C0451.checked side i k
+  · exact C0452.checked side i k
+  · exact C0453.checked side i k
+  · exact C0454.checked side i k
+  · exact C0455.checked side i k
+  · exact C0456.checked side i k
+  · exact C0457.checked side i k
+  · exact C0458.checked side i k
+  · exact C0459.checked side i k
+  · exact C0460.checked side i k
+  · exact C0461.checked side i k
+  · exact C0462.checked side i k
+  · exact C0463.checked side i k
+  · exact C0464.checked side i k
+  · exact C0465.checked side i k
+  · exact C0466.checked side i k
+  · exact C0467.checked side i k
+  · exact C0468.checked side i k
+  · exact C0469.checked side i k
+  · exact C0470.checked side i k
+  · exact C0471.checked side i k
+  · exact C0472.checked side i k
+  · exact C0473.checked side i k
+  · exact C0474.checked side i k
+  · exact C0475.checked side i k
+  · exact C0476.checked side i k
+  · exact C0477.checked side i k
+  · exact C0478.checked side i k
+  · exact C0479.checked side i k
+  · exact C0480.checked side i k
+  · exact C0481.checked side i k
+  · exact C0482.checked side i k
+  · exact C0483.checked side i k
+  · exact C0484.checked side i k
+  · exact C0485.checked side i k
+  · exact C0486.checked side i k
+  · exact C0487.checked side i k
+  · exact C0488.checked side i k
+  · exact C0489.checked side i k
+  · exact C0490.checked side i k
+  · exact C0491.checked side i k
+  · exact C0492.checked side i k
+  · exact C0493.checked side i k
+  · exact C0494.checked side i k
+  · exact C0495.checked side i k
+  · exact C0496.checked side i k
+  · exact C0497.checked side i k
+  · exact C0498.checked side i k
+  · exact C0499.checked side i k
+  · exact C0500.checked side i k
+  · exact C0501.checked side i k
+  · exact C0502.checked side i k
+  · exact C0503.checked side i k
+  · exact C0504.checked side i k
+  · exact C0505.checked side i k
+  · exact C0506.checked side i k
+  · exact C0507.checked side i k
+  · exact C0508.checked side i k
+  · exact C0509.checked side i k
+  · exact C0510.checked side i k
+  · exact C0511.checked side i k
+  · exact C0512.checked side i k
+  · exact C0513.checked side i k
+  · exact C0514.checked side i k
+  · exact C0515.checked side i k
+  · exact C0516.checked side i k
+  · exact C0517.checked side i k
+  · exact C0518.checked side i k
+  · exact C0519.checked side i k
+  · exact C0520.checked side i k
+  · exact C0521.checked side i k
+  · exact C0522.checked side i k
+  · exact C0523.checked side i k
+  · exact C0524.checked side i k
+  · exact C0525.checked side i k
+  · exact C0526.checked side i k
+  · exact C0527.checked side i k
+  · exact C0528.checked side i k
+  · exact C0529.checked side i k
+  · exact C0530.checked side i k
+  · exact C0531.checked side i k
+  · exact C0532.checked side i k
+  · exact C0533.checked side i k
+  · exact C0534.checked side i k
+  · exact C0535.checked side i k
+  · exact C0536.checked side i k
+  · exact C0537.checked side i k
+  · exact C0538.checked side i k
+  · exact C0539.checked side i k
+  · exact C0540.checked side i k
+  · exact C0541.checked side i k
+  · exact C0542.checked side i k
+  · exact C0543.checked side i k
+  · exact C0544.checked side i k
+  · exact C0545.checked side i k
+  · exact C0546.checked side i k
+  · exact C0547.checked side i k
+  · exact C0548.checked side i k
+  · exact C0549.checked side i k
+  · exact C0550.checked side i k
+  · exact C0551.checked side i k
+  · exact C0552.checked side i k
+  · exact C0553.checked side i k
+  · exact C0554.checked side i k
+  · exact C0555.checked side i k
+  · exact C0556.checked side i k
+  · exact C0557.checked side i k
+  · exact C0558.checked side i k
+  · exact C0559.checked side i k
+  · exact C0560.checked side i k
+  · exact C0561.checked side i k
+  · exact C0562.checked side i k
+  · exact C0563.checked side i k
+  · exact C0564.checked side i k
+  · exact C0565.checked side i k
+  · exact C0566.checked side i k
+  · exact C0567.checked side i k
+  · exact C0568.checked side i k
+  · exact C0569.checked side i k
+  · exact C0570.checked side i k
+  · exact C0571.checked side i k
+  · exact C0572.checked side i k
+  · exact C0573.checked side i k
+  · exact C0574.checked side i k
+  · exact C0575.checked side i k
+  · exact C0576.checked side i k
+  · exact C0577.checked side i k
+  · exact C0578.checked side i k
+  · exact C0579.checked side i k
+  · exact C0580.checked side i k
+  · exact C0581.checked side i k
+  · exact C0582.checked side i k
+  · exact C0583.checked side i k
+  · exact C0584.checked side i k
+  · exact C0585.checked side i k
+  · exact C0586.checked side i k
+  · exact C0587.checked side i k
+  · exact C0588.checked side i k
+  · exact C0589.checked side i k
+  · exact C0590.checked side i k
+  · exact C0591.checked side i k
+  · exact C0592.checked side i k
+  · exact C0593.checked side i k
+  · exact C0594.checked side i k
+  · exact C0595.checked side i k
+  · exact C0596.checked side i k
+  · exact C0597.checked side i k
+  · exact C0598.checked side i k
+  · exact C0599.checked side i k
+  · exact C0600.checked side i k
+  · exact C0601.checked side i k
+  · exact C0602.checked side i k
+  · exact C0603.checked side i k
+  · exact C0604.checked side i k
+  · exact C0605.checked side i k
+  · exact C0606.checked side i k
+  · exact C0607.checked side i k
+  · exact C0608.checked side i k
+  · exact C0609.checked side i k
+  · exact C0610.checked side i k
+  · exact C0611.checked side i k
+  · exact C0612.checked side i k
+  · exact C0613.checked side i k
+  · exact C0614.checked side i k
+  · exact C0615.checked side i k
+  · exact C0616.checked side i k
+  · exact C0617.checked side i k
+  · exact C0618.checked side i k
+  · exact C0619.checked side i k
+  · exact C0620.checked side i k
+  · exact C0621.checked side i k
+  · exact C0622.checked side i k
+  · exact C0623.checked side i k
+  · exact C0624.checked side i k
+  · exact C0625.checked side i k
+  · exact C0626.checked side i k
+  · exact C0627.checked side i k
+  · exact C0628.checked side i k
+  · exact C0629.checked side i k
+  · exact C0630.checked side i k
+  · exact C0631.checked side i k
+  · exact C0632.checked side i k
+  · exact C0633.checked side i k
+  · exact C0634.checked side i k
+  · exact C0635.checked side i k
+  · exact C0636.checked side i k
+  · exact C0637.checked side i k
+  · exact C0638.checked side i k
+  · exact C0639.checked side i k
+  · exact C0640.checked side i k
+end EpsteinPaper.GlobalComparison.LiteralBankChecks
+#print axioms EpsteinPaper.GlobalComparison.LiteralBankChecks.chunks_checked

@@ -1,0 +1,24 @@
+module
+
+public import EpsteinPaper.GlobalComparison.BetaAnchorData.Checks.DualA14
+public import EpsteinPaper.GlobalComparison.AnchorMomentData.DualA14
+public import EpsteinPaper.GlobalComparison.Cover.Bank
+
+@[expose] public section
+open LeanCert.Core LeanCert.Engine EpsteinPaper.Numerics
+namespace EpsteinPaper.GlobalComparison.BetaAnchorData.Actual.DualA14
+theorem bounds (rate : ℝ) (hrate : rate∈anchorRateInterval 14)
+    (i : Fin 17) (k : ℕ) (hk : k≤80) :
+    FixedContains (Data.DualA14.data i k)
+      (normalizedPolynomialMoment rate (Cover.bankExponent 1) (betaPolynomial i.val) k) := by
+  have h := fixed_beta_mem rate AnchorMomentData.Raw.DualA14.exponent
+    AnchorMomentData.Raw.DualA14.table (Data.DualA14.data) Checks.DualA14.checked
+    (AnchorMomentData.DualA14.bounds rate hrate) i k hk
+  simpa [Cover.bankExponent,AnchorMomentData.Raw.DualA14.exponent] using h
+theorem at_anchor (i : Fin 17) (k : ℕ) (hk : k≤80) :
+    FixedContains (Data.DualA14.data i k)
+      (normalizedPolynomialMoment (Real.pi*((14 : ℝ)/4))
+        (Cover.bankExponent 1) (betaPolynomial i.val) k) :=
+  bounds _ (anchorRate_mem 14) i k hk
+end EpsteinPaper.GlobalComparison.BetaAnchorData.Actual.DualA14
+#print axioms EpsteinPaper.GlobalComparison.BetaAnchorData.Actual.DualA14.at_anchor

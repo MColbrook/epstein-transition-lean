@@ -1,0 +1,2952 @@
+module
+
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0000
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0001
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0002
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0003
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0004
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0005
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0006
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0007
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0008
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0009
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0010
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0011
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0012
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0013
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0014
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0015
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0016
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0017
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0018
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0019
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0020
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0021
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0022
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0023
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0024
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0025
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0026
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0027
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0028
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0029
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0030
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0031
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0032
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0033
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0034
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0035
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0036
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0037
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0038
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0039
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0040
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0041
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0042
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0043
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0044
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0045
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0046
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0047
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0048
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0049
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0050
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0051
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0052
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0053
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0054
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0055
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0056
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0057
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0058
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0059
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0060
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0061
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0062
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0063
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0064
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0065
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0066
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0067
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0068
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0069
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0070
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0071
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0072
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0073
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0074
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0075
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0076
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0077
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0078
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0079
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0080
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0081
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0082
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0083
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0084
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0085
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0086
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0087
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0088
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0089
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0090
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0091
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0092
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0093
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0094
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0095
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0096
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0097
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0098
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0099
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0100
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0101
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0102
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0103
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0104
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0105
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0106
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0107
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0108
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0109
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0110
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0111
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0112
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0113
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0114
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0115
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0116
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0117
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0118
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0119
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0120
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0121
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0122
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0123
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0124
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0125
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0126
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0127
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0128
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0129
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0130
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0131
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0132
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0133
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0134
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0135
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0136
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0137
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0138
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0139
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0140
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0141
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0142
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0143
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0144
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0145
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0146
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0147
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0148
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0149
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0150
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0151
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0152
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0153
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0154
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0155
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0156
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0157
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0158
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0159
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0160
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0161
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0162
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0163
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0164
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0165
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0166
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0167
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0168
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0169
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0170
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0171
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0172
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0173
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0174
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0175
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0176
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0177
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0178
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0179
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0180
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0181
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0182
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0183
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0184
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0185
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0186
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0187
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0188
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0189
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0190
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0191
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0192
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0193
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0194
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0195
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0196
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0197
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0198
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0199
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0200
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0201
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0202
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0203
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0204
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0205
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0206
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0207
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0208
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0209
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0210
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0211
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0212
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0213
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0214
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0215
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0216
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0217
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0218
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0219
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0220
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0221
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0222
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0223
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0224
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0225
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0226
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0227
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0228
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0229
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0230
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0231
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0232
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0233
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0234
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0235
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0236
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0237
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0238
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0239
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0240
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0241
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0242
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0243
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0244
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0245
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0246
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0247
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0248
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0249
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0250
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0251
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0252
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0253
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0254
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0255
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0256
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0257
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0258
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0259
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0260
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0261
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0262
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0263
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0264
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0265
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0266
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0267
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0268
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0269
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0270
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0271
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0272
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0273
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0274
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0275
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0276
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0277
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0278
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0279
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0280
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0281
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0282
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0283
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0284
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0285
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0286
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0287
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0288
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0289
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0290
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0291
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0292
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0293
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0294
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0295
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0296
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0297
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0298
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0299
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0300
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0301
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0302
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0303
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0304
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0305
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0306
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0307
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0308
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0309
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0310
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0311
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0312
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0313
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0314
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0315
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0316
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0317
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0318
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0319
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0320
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0321
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0322
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0323
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0324
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0325
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0326
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0327
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0328
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0329
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0330
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0331
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0332
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0333
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0334
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0335
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0336
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0337
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0338
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0339
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0340
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0341
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0342
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0343
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0344
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0345
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0346
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0347
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0348
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0349
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0350
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0351
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0352
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0353
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0354
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0355
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0356
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0357
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0358
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0359
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0360
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0361
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0362
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0363
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0364
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0365
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0366
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0367
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0368
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0369
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0370
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0371
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0372
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0373
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0374
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0375
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0376
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0377
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0378
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0379
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0380
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0381
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0382
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0383
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0384
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0385
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0386
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0387
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0388
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0389
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0390
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0391
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0392
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0393
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0394
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0395
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0396
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0397
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0398
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0399
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0400
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0401
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0402
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0403
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0404
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0405
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0406
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0407
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0408
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0409
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0410
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0411
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0412
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0413
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0414
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0415
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0416
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0417
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0418
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0419
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0420
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0421
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0422
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0423
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0424
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0425
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0426
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0427
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0428
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0429
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0430
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0431
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0432
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0433
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0434
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0435
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0436
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0437
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0438
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0439
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0440
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0441
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0442
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0443
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0444
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0445
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0446
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0447
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0448
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0449
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0450
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0451
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0452
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0453
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0454
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0455
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0456
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0457
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0458
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0459
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0460
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0461
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0462
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0463
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0464
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0465
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0466
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0467
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0468
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0469
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0470
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0471
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0472
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0473
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0474
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0475
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0476
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0477
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0478
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0479
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0480
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0481
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0482
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0483
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0484
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0485
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0486
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0487
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0488
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0489
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0490
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0491
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0492
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0493
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0494
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0495
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0496
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0497
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0498
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0499
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0500
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0501
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0502
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0503
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0504
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0505
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0506
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0507
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0508
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0509
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0510
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0511
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0512
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0513
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0514
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0515
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0516
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0517
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0518
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0519
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0520
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0521
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0522
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0523
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0524
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0525
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0526
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0527
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0528
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0529
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0530
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0531
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0532
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0533
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0534
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0535
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0536
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0537
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0538
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0539
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0540
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0541
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0542
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0543
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0544
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0545
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0546
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0547
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0548
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0549
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0550
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0551
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0552
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0553
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0554
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0555
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0556
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0557
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0558
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0559
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0560
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0561
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0562
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0563
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0564
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0565
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0566
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0567
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0568
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0569
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0570
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0571
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0572
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0573
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0574
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0575
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0576
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0577
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0578
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0579
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0580
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0581
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0582
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0583
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0584
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0585
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0586
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0587
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0588
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0589
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0590
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0591
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0592
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0593
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0594
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0595
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0596
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0597
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0598
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0599
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0600
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0601
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0602
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0603
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0604
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0605
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0606
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0607
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0608
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0609
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0610
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0611
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0612
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0613
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0614
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0615
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0616
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0617
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0618
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0619
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0620
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0621
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0622
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0623
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0624
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0625
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0626
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0627
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0628
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0629
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0630
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0631
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0632
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0633
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0634
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0635
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0636
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0637
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0638
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0639
+public import EpsteinPaper.GlobalComparison.BankLiteralData.Chunks.C0640
+
+@[expose] public section
+namespace EpsteinPaper.GlobalComparison.Cover
+noncomputable def literalNode0007 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 2 then
+    if index < 1 then
+      BankLiteralData.Chunks.C0000.entries offset
+    else
+      BankLiteralData.Chunks.C0001.entries offset
+  else
+    if index < 3 then
+      BankLiteralData.Chunks.C0002.entries offset
+    else
+      if index < 4 then
+        BankLiteralData.Chunks.C0003.entries offset
+      else
+        BankLiteralData.Chunks.C0004.entries offset
+
+noncomputable def literalNode0008 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 7 then
+    if index < 6 then
+      BankLiteralData.Chunks.C0005.entries offset
+    else
+      BankLiteralData.Chunks.C0006.entries offset
+  else
+    if index < 8 then
+      BankLiteralData.Chunks.C0007.entries offset
+    else
+      if index < 9 then
+        BankLiteralData.Chunks.C0008.entries offset
+      else
+        BankLiteralData.Chunks.C0009.entries offset
+
+noncomputable def literalNode0006 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 5 then literalNode0007 index offset else literalNode0008 index offset
+
+noncomputable def literalNode0010 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 12 then
+    if index < 11 then
+      BankLiteralData.Chunks.C0010.entries offset
+    else
+      BankLiteralData.Chunks.C0011.entries offset
+  else
+    if index < 13 then
+      BankLiteralData.Chunks.C0012.entries offset
+    else
+      if index < 14 then
+        BankLiteralData.Chunks.C0013.entries offset
+      else
+        BankLiteralData.Chunks.C0014.entries offset
+
+noncomputable def literalNode0011 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 17 then
+    if index < 16 then
+      BankLiteralData.Chunks.C0015.entries offset
+    else
+      BankLiteralData.Chunks.C0016.entries offset
+  else
+    if index < 18 then
+      BankLiteralData.Chunks.C0017.entries offset
+    else
+      if index < 19 then
+        BankLiteralData.Chunks.C0018.entries offset
+      else
+        BankLiteralData.Chunks.C0019.entries offset
+
+noncomputable def literalNode0009 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 15 then literalNode0010 index offset else literalNode0011 index offset
+
+noncomputable def literalNode0005 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 10 then literalNode0006 index offset else literalNode0009 index offset
+
+noncomputable def literalNode0014 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 22 then
+    if index < 21 then
+      BankLiteralData.Chunks.C0020.entries offset
+    else
+      BankLiteralData.Chunks.C0021.entries offset
+  else
+    if index < 23 then
+      BankLiteralData.Chunks.C0022.entries offset
+    else
+      if index < 24 then
+        BankLiteralData.Chunks.C0023.entries offset
+      else
+        BankLiteralData.Chunks.C0024.entries offset
+
+noncomputable def literalNode0015 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 27 then
+    if index < 26 then
+      BankLiteralData.Chunks.C0025.entries offset
+    else
+      BankLiteralData.Chunks.C0026.entries offset
+  else
+    if index < 28 then
+      BankLiteralData.Chunks.C0027.entries offset
+    else
+      if index < 29 then
+        BankLiteralData.Chunks.C0028.entries offset
+      else
+        BankLiteralData.Chunks.C0029.entries offset
+
+noncomputable def literalNode0013 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 25 then literalNode0014 index offset else literalNode0015 index offset
+
+noncomputable def literalNode0017 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 32 then
+    if index < 31 then
+      BankLiteralData.Chunks.C0030.entries offset
+    else
+      BankLiteralData.Chunks.C0031.entries offset
+  else
+    if index < 33 then
+      BankLiteralData.Chunks.C0032.entries offset
+    else
+      if index < 34 then
+        BankLiteralData.Chunks.C0033.entries offset
+      else
+        BankLiteralData.Chunks.C0034.entries offset
+
+noncomputable def literalNode0018 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 37 then
+    if index < 36 then
+      BankLiteralData.Chunks.C0035.entries offset
+    else
+      BankLiteralData.Chunks.C0036.entries offset
+  else
+    if index < 38 then
+      BankLiteralData.Chunks.C0037.entries offset
+    else
+      if index < 39 then
+        BankLiteralData.Chunks.C0038.entries offset
+      else
+        BankLiteralData.Chunks.C0039.entries offset
+
+noncomputable def literalNode0016 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 35 then literalNode0017 index offset else literalNode0018 index offset
+
+noncomputable def literalNode0012 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 30 then literalNode0013 index offset else literalNode0016 index offset
+
+noncomputable def literalNode0004 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 20 then literalNode0005 index offset else literalNode0012 index offset
+
+noncomputable def literalNode0022 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 42 then
+    if index < 41 then
+      BankLiteralData.Chunks.C0040.entries offset
+    else
+      BankLiteralData.Chunks.C0041.entries offset
+  else
+    if index < 43 then
+      BankLiteralData.Chunks.C0042.entries offset
+    else
+      if index < 44 then
+        BankLiteralData.Chunks.C0043.entries offset
+      else
+        BankLiteralData.Chunks.C0044.entries offset
+
+noncomputable def literalNode0023 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 47 then
+    if index < 46 then
+      BankLiteralData.Chunks.C0045.entries offset
+    else
+      BankLiteralData.Chunks.C0046.entries offset
+  else
+    if index < 48 then
+      BankLiteralData.Chunks.C0047.entries offset
+    else
+      if index < 49 then
+        BankLiteralData.Chunks.C0048.entries offset
+      else
+        BankLiteralData.Chunks.C0049.entries offset
+
+noncomputable def literalNode0021 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 45 then literalNode0022 index offset else literalNode0023 index offset
+
+noncomputable def literalNode0025 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 52 then
+    if index < 51 then
+      BankLiteralData.Chunks.C0050.entries offset
+    else
+      BankLiteralData.Chunks.C0051.entries offset
+  else
+    if index < 53 then
+      BankLiteralData.Chunks.C0052.entries offset
+    else
+      if index < 54 then
+        BankLiteralData.Chunks.C0053.entries offset
+      else
+        BankLiteralData.Chunks.C0054.entries offset
+
+noncomputable def literalNode0026 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 57 then
+    if index < 56 then
+      BankLiteralData.Chunks.C0055.entries offset
+    else
+      BankLiteralData.Chunks.C0056.entries offset
+  else
+    if index < 58 then
+      BankLiteralData.Chunks.C0057.entries offset
+    else
+      if index < 59 then
+        BankLiteralData.Chunks.C0058.entries offset
+      else
+        BankLiteralData.Chunks.C0059.entries offset
+
+noncomputable def literalNode0024 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 55 then literalNode0025 index offset else literalNode0026 index offset
+
+noncomputable def literalNode0020 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 50 then literalNode0021 index offset else literalNode0024 index offset
+
+noncomputable def literalNode0029 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 62 then
+    if index < 61 then
+      BankLiteralData.Chunks.C0060.entries offset
+    else
+      BankLiteralData.Chunks.C0061.entries offset
+  else
+    if index < 63 then
+      BankLiteralData.Chunks.C0062.entries offset
+    else
+      if index < 64 then
+        BankLiteralData.Chunks.C0063.entries offset
+      else
+        BankLiteralData.Chunks.C0064.entries offset
+
+noncomputable def literalNode0030 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 67 then
+    if index < 66 then
+      BankLiteralData.Chunks.C0065.entries offset
+    else
+      BankLiteralData.Chunks.C0066.entries offset
+  else
+    if index < 68 then
+      BankLiteralData.Chunks.C0067.entries offset
+    else
+      if index < 69 then
+        BankLiteralData.Chunks.C0068.entries offset
+      else
+        BankLiteralData.Chunks.C0069.entries offset
+
+noncomputable def literalNode0028 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 65 then literalNode0029 index offset else literalNode0030 index offset
+
+noncomputable def literalNode0032 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 72 then
+    if index < 71 then
+      BankLiteralData.Chunks.C0070.entries offset
+    else
+      BankLiteralData.Chunks.C0071.entries offset
+  else
+    if index < 73 then
+      BankLiteralData.Chunks.C0072.entries offset
+    else
+      if index < 74 then
+        BankLiteralData.Chunks.C0073.entries offset
+      else
+        BankLiteralData.Chunks.C0074.entries offset
+
+noncomputable def literalNode0033 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 77 then
+    if index < 76 then
+      BankLiteralData.Chunks.C0075.entries offset
+    else
+      BankLiteralData.Chunks.C0076.entries offset
+  else
+    if index < 78 then
+      BankLiteralData.Chunks.C0077.entries offset
+    else
+      if index < 79 then
+        BankLiteralData.Chunks.C0078.entries offset
+      else
+        BankLiteralData.Chunks.C0079.entries offset
+
+noncomputable def literalNode0031 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 75 then literalNode0032 index offset else literalNode0033 index offset
+
+noncomputable def literalNode0027 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 70 then literalNode0028 index offset else literalNode0031 index offset
+
+noncomputable def literalNode0019 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 60 then literalNode0020 index offset else literalNode0027 index offset
+
+noncomputable def literalNode0003 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 40 then literalNode0004 index offset else literalNode0019 index offset
+
+noncomputable def literalNode0038 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 82 then
+    if index < 81 then
+      BankLiteralData.Chunks.C0080.entries offset
+    else
+      BankLiteralData.Chunks.C0081.entries offset
+  else
+    if index < 83 then
+      BankLiteralData.Chunks.C0082.entries offset
+    else
+      if index < 84 then
+        BankLiteralData.Chunks.C0083.entries offset
+      else
+        BankLiteralData.Chunks.C0084.entries offset
+
+noncomputable def literalNode0039 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 87 then
+    if index < 86 then
+      BankLiteralData.Chunks.C0085.entries offset
+    else
+      BankLiteralData.Chunks.C0086.entries offset
+  else
+    if index < 88 then
+      BankLiteralData.Chunks.C0087.entries offset
+    else
+      if index < 89 then
+        BankLiteralData.Chunks.C0088.entries offset
+      else
+        BankLiteralData.Chunks.C0089.entries offset
+
+noncomputable def literalNode0037 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 85 then literalNode0038 index offset else literalNode0039 index offset
+
+noncomputable def literalNode0041 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 92 then
+    if index < 91 then
+      BankLiteralData.Chunks.C0090.entries offset
+    else
+      BankLiteralData.Chunks.C0091.entries offset
+  else
+    if index < 93 then
+      BankLiteralData.Chunks.C0092.entries offset
+    else
+      if index < 94 then
+        BankLiteralData.Chunks.C0093.entries offset
+      else
+        BankLiteralData.Chunks.C0094.entries offset
+
+noncomputable def literalNode0042 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 97 then
+    if index < 96 then
+      BankLiteralData.Chunks.C0095.entries offset
+    else
+      BankLiteralData.Chunks.C0096.entries offset
+  else
+    if index < 98 then
+      BankLiteralData.Chunks.C0097.entries offset
+    else
+      if index < 99 then
+        BankLiteralData.Chunks.C0098.entries offset
+      else
+        BankLiteralData.Chunks.C0099.entries offset
+
+noncomputable def literalNode0040 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 95 then literalNode0041 index offset else literalNode0042 index offset
+
+noncomputable def literalNode0036 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 90 then literalNode0037 index offset else literalNode0040 index offset
+
+noncomputable def literalNode0045 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 102 then
+    if index < 101 then
+      BankLiteralData.Chunks.C0100.entries offset
+    else
+      BankLiteralData.Chunks.C0101.entries offset
+  else
+    if index < 103 then
+      BankLiteralData.Chunks.C0102.entries offset
+    else
+      if index < 104 then
+        BankLiteralData.Chunks.C0103.entries offset
+      else
+        BankLiteralData.Chunks.C0104.entries offset
+
+noncomputable def literalNode0046 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 107 then
+    if index < 106 then
+      BankLiteralData.Chunks.C0105.entries offset
+    else
+      BankLiteralData.Chunks.C0106.entries offset
+  else
+    if index < 108 then
+      BankLiteralData.Chunks.C0107.entries offset
+    else
+      if index < 109 then
+        BankLiteralData.Chunks.C0108.entries offset
+      else
+        BankLiteralData.Chunks.C0109.entries offset
+
+noncomputable def literalNode0044 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 105 then literalNode0045 index offset else literalNode0046 index offset
+
+noncomputable def literalNode0048 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 112 then
+    if index < 111 then
+      BankLiteralData.Chunks.C0110.entries offset
+    else
+      BankLiteralData.Chunks.C0111.entries offset
+  else
+    if index < 113 then
+      BankLiteralData.Chunks.C0112.entries offset
+    else
+      if index < 114 then
+        BankLiteralData.Chunks.C0113.entries offset
+      else
+        BankLiteralData.Chunks.C0114.entries offset
+
+noncomputable def literalNode0049 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 117 then
+    if index < 116 then
+      BankLiteralData.Chunks.C0115.entries offset
+    else
+      BankLiteralData.Chunks.C0116.entries offset
+  else
+    if index < 118 then
+      BankLiteralData.Chunks.C0117.entries offset
+    else
+      if index < 119 then
+        BankLiteralData.Chunks.C0118.entries offset
+      else
+        BankLiteralData.Chunks.C0119.entries offset
+
+noncomputable def literalNode0047 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 115 then literalNode0048 index offset else literalNode0049 index offset
+
+noncomputable def literalNode0043 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 110 then literalNode0044 index offset else literalNode0047 index offset
+
+noncomputable def literalNode0035 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 100 then literalNode0036 index offset else literalNode0043 index offset
+
+noncomputable def literalNode0053 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 122 then
+    if index < 121 then
+      BankLiteralData.Chunks.C0120.entries offset
+    else
+      BankLiteralData.Chunks.C0121.entries offset
+  else
+    if index < 123 then
+      BankLiteralData.Chunks.C0122.entries offset
+    else
+      if index < 124 then
+        BankLiteralData.Chunks.C0123.entries offset
+      else
+        BankLiteralData.Chunks.C0124.entries offset
+
+noncomputable def literalNode0054 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 127 then
+    if index < 126 then
+      BankLiteralData.Chunks.C0125.entries offset
+    else
+      BankLiteralData.Chunks.C0126.entries offset
+  else
+    if index < 128 then
+      BankLiteralData.Chunks.C0127.entries offset
+    else
+      if index < 129 then
+        BankLiteralData.Chunks.C0128.entries offset
+      else
+        BankLiteralData.Chunks.C0129.entries offset
+
+noncomputable def literalNode0052 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 125 then literalNode0053 index offset else literalNode0054 index offset
+
+noncomputable def literalNode0056 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 132 then
+    if index < 131 then
+      BankLiteralData.Chunks.C0130.entries offset
+    else
+      BankLiteralData.Chunks.C0131.entries offset
+  else
+    if index < 133 then
+      BankLiteralData.Chunks.C0132.entries offset
+    else
+      if index < 134 then
+        BankLiteralData.Chunks.C0133.entries offset
+      else
+        BankLiteralData.Chunks.C0134.entries offset
+
+noncomputable def literalNode0057 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 137 then
+    if index < 136 then
+      BankLiteralData.Chunks.C0135.entries offset
+    else
+      BankLiteralData.Chunks.C0136.entries offset
+  else
+    if index < 138 then
+      BankLiteralData.Chunks.C0137.entries offset
+    else
+      if index < 139 then
+        BankLiteralData.Chunks.C0138.entries offset
+      else
+        BankLiteralData.Chunks.C0139.entries offset
+
+noncomputable def literalNode0055 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 135 then literalNode0056 index offset else literalNode0057 index offset
+
+noncomputable def literalNode0051 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 130 then literalNode0052 index offset else literalNode0055 index offset
+
+noncomputable def literalNode0060 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 142 then
+    if index < 141 then
+      BankLiteralData.Chunks.C0140.entries offset
+    else
+      BankLiteralData.Chunks.C0141.entries offset
+  else
+    if index < 143 then
+      BankLiteralData.Chunks.C0142.entries offset
+    else
+      if index < 144 then
+        BankLiteralData.Chunks.C0143.entries offset
+      else
+        BankLiteralData.Chunks.C0144.entries offset
+
+noncomputable def literalNode0061 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 147 then
+    if index < 146 then
+      BankLiteralData.Chunks.C0145.entries offset
+    else
+      BankLiteralData.Chunks.C0146.entries offset
+  else
+    if index < 148 then
+      BankLiteralData.Chunks.C0147.entries offset
+    else
+      if index < 149 then
+        BankLiteralData.Chunks.C0148.entries offset
+      else
+        BankLiteralData.Chunks.C0149.entries offset
+
+noncomputable def literalNode0059 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 145 then literalNode0060 index offset else literalNode0061 index offset
+
+noncomputable def literalNode0063 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 152 then
+    if index < 151 then
+      BankLiteralData.Chunks.C0150.entries offset
+    else
+      BankLiteralData.Chunks.C0151.entries offset
+  else
+    if index < 153 then
+      BankLiteralData.Chunks.C0152.entries offset
+    else
+      if index < 154 then
+        BankLiteralData.Chunks.C0153.entries offset
+      else
+        BankLiteralData.Chunks.C0154.entries offset
+
+noncomputable def literalNode0064 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 157 then
+    if index < 156 then
+      BankLiteralData.Chunks.C0155.entries offset
+    else
+      BankLiteralData.Chunks.C0156.entries offset
+  else
+    if index < 158 then
+      BankLiteralData.Chunks.C0157.entries offset
+    else
+      if index < 159 then
+        BankLiteralData.Chunks.C0158.entries offset
+      else
+        BankLiteralData.Chunks.C0159.entries offset
+
+noncomputable def literalNode0062 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 155 then literalNode0063 index offset else literalNode0064 index offset
+
+noncomputable def literalNode0058 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 150 then literalNode0059 index offset else literalNode0062 index offset
+
+noncomputable def literalNode0050 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 140 then literalNode0051 index offset else literalNode0058 index offset
+
+noncomputable def literalNode0034 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 120 then literalNode0035 index offset else literalNode0050 index offset
+
+noncomputable def literalNode0002 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 80 then literalNode0003 index offset else literalNode0034 index offset
+
+noncomputable def literalNode0070 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 162 then
+    if index < 161 then
+      BankLiteralData.Chunks.C0160.entries offset
+    else
+      BankLiteralData.Chunks.C0161.entries offset
+  else
+    if index < 163 then
+      BankLiteralData.Chunks.C0162.entries offset
+    else
+      if index < 164 then
+        BankLiteralData.Chunks.C0163.entries offset
+      else
+        BankLiteralData.Chunks.C0164.entries offset
+
+noncomputable def literalNode0071 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 167 then
+    if index < 166 then
+      BankLiteralData.Chunks.C0165.entries offset
+    else
+      BankLiteralData.Chunks.C0166.entries offset
+  else
+    if index < 168 then
+      BankLiteralData.Chunks.C0167.entries offset
+    else
+      if index < 169 then
+        BankLiteralData.Chunks.C0168.entries offset
+      else
+        BankLiteralData.Chunks.C0169.entries offset
+
+noncomputable def literalNode0069 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 165 then literalNode0070 index offset else literalNode0071 index offset
+
+noncomputable def literalNode0073 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 172 then
+    if index < 171 then
+      BankLiteralData.Chunks.C0170.entries offset
+    else
+      BankLiteralData.Chunks.C0171.entries offset
+  else
+    if index < 173 then
+      BankLiteralData.Chunks.C0172.entries offset
+    else
+      if index < 174 then
+        BankLiteralData.Chunks.C0173.entries offset
+      else
+        BankLiteralData.Chunks.C0174.entries offset
+
+noncomputable def literalNode0074 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 177 then
+    if index < 176 then
+      BankLiteralData.Chunks.C0175.entries offset
+    else
+      BankLiteralData.Chunks.C0176.entries offset
+  else
+    if index < 178 then
+      BankLiteralData.Chunks.C0177.entries offset
+    else
+      if index < 179 then
+        BankLiteralData.Chunks.C0178.entries offset
+      else
+        BankLiteralData.Chunks.C0179.entries offset
+
+noncomputable def literalNode0072 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 175 then literalNode0073 index offset else literalNode0074 index offset
+
+noncomputable def literalNode0068 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 170 then literalNode0069 index offset else literalNode0072 index offset
+
+noncomputable def literalNode0077 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 182 then
+    if index < 181 then
+      BankLiteralData.Chunks.C0180.entries offset
+    else
+      BankLiteralData.Chunks.C0181.entries offset
+  else
+    if index < 183 then
+      BankLiteralData.Chunks.C0182.entries offset
+    else
+      if index < 184 then
+        BankLiteralData.Chunks.C0183.entries offset
+      else
+        BankLiteralData.Chunks.C0184.entries offset
+
+noncomputable def literalNode0078 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 187 then
+    if index < 186 then
+      BankLiteralData.Chunks.C0185.entries offset
+    else
+      BankLiteralData.Chunks.C0186.entries offset
+  else
+    if index < 188 then
+      BankLiteralData.Chunks.C0187.entries offset
+    else
+      if index < 189 then
+        BankLiteralData.Chunks.C0188.entries offset
+      else
+        BankLiteralData.Chunks.C0189.entries offset
+
+noncomputable def literalNode0076 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 185 then literalNode0077 index offset else literalNode0078 index offset
+
+noncomputable def literalNode0080 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 192 then
+    if index < 191 then
+      BankLiteralData.Chunks.C0190.entries offset
+    else
+      BankLiteralData.Chunks.C0191.entries offset
+  else
+    if index < 193 then
+      BankLiteralData.Chunks.C0192.entries offset
+    else
+      if index < 194 then
+        BankLiteralData.Chunks.C0193.entries offset
+      else
+        BankLiteralData.Chunks.C0194.entries offset
+
+noncomputable def literalNode0081 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 197 then
+    if index < 196 then
+      BankLiteralData.Chunks.C0195.entries offset
+    else
+      BankLiteralData.Chunks.C0196.entries offset
+  else
+    if index < 198 then
+      BankLiteralData.Chunks.C0197.entries offset
+    else
+      if index < 199 then
+        BankLiteralData.Chunks.C0198.entries offset
+      else
+        BankLiteralData.Chunks.C0199.entries offset
+
+noncomputable def literalNode0079 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 195 then literalNode0080 index offset else literalNode0081 index offset
+
+noncomputable def literalNode0075 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 190 then literalNode0076 index offset else literalNode0079 index offset
+
+noncomputable def literalNode0067 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 180 then literalNode0068 index offset else literalNode0075 index offset
+
+noncomputable def literalNode0085 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 202 then
+    if index < 201 then
+      BankLiteralData.Chunks.C0200.entries offset
+    else
+      BankLiteralData.Chunks.C0201.entries offset
+  else
+    if index < 203 then
+      BankLiteralData.Chunks.C0202.entries offset
+    else
+      if index < 204 then
+        BankLiteralData.Chunks.C0203.entries offset
+      else
+        BankLiteralData.Chunks.C0204.entries offset
+
+noncomputable def literalNode0086 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 207 then
+    if index < 206 then
+      BankLiteralData.Chunks.C0205.entries offset
+    else
+      BankLiteralData.Chunks.C0206.entries offset
+  else
+    if index < 208 then
+      BankLiteralData.Chunks.C0207.entries offset
+    else
+      if index < 209 then
+        BankLiteralData.Chunks.C0208.entries offset
+      else
+        BankLiteralData.Chunks.C0209.entries offset
+
+noncomputable def literalNode0084 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 205 then literalNode0085 index offset else literalNode0086 index offset
+
+noncomputable def literalNode0088 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 212 then
+    if index < 211 then
+      BankLiteralData.Chunks.C0210.entries offset
+    else
+      BankLiteralData.Chunks.C0211.entries offset
+  else
+    if index < 213 then
+      BankLiteralData.Chunks.C0212.entries offset
+    else
+      if index < 214 then
+        BankLiteralData.Chunks.C0213.entries offset
+      else
+        BankLiteralData.Chunks.C0214.entries offset
+
+noncomputable def literalNode0089 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 217 then
+    if index < 216 then
+      BankLiteralData.Chunks.C0215.entries offset
+    else
+      BankLiteralData.Chunks.C0216.entries offset
+  else
+    if index < 218 then
+      BankLiteralData.Chunks.C0217.entries offset
+    else
+      if index < 219 then
+        BankLiteralData.Chunks.C0218.entries offset
+      else
+        BankLiteralData.Chunks.C0219.entries offset
+
+noncomputable def literalNode0087 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 215 then literalNode0088 index offset else literalNode0089 index offset
+
+noncomputable def literalNode0083 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 210 then literalNode0084 index offset else literalNode0087 index offset
+
+noncomputable def literalNode0092 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 222 then
+    if index < 221 then
+      BankLiteralData.Chunks.C0220.entries offset
+    else
+      BankLiteralData.Chunks.C0221.entries offset
+  else
+    if index < 223 then
+      BankLiteralData.Chunks.C0222.entries offset
+    else
+      if index < 224 then
+        BankLiteralData.Chunks.C0223.entries offset
+      else
+        BankLiteralData.Chunks.C0224.entries offset
+
+noncomputable def literalNode0093 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 227 then
+    if index < 226 then
+      BankLiteralData.Chunks.C0225.entries offset
+    else
+      BankLiteralData.Chunks.C0226.entries offset
+  else
+    if index < 228 then
+      BankLiteralData.Chunks.C0227.entries offset
+    else
+      if index < 229 then
+        BankLiteralData.Chunks.C0228.entries offset
+      else
+        BankLiteralData.Chunks.C0229.entries offset
+
+noncomputable def literalNode0091 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 225 then literalNode0092 index offset else literalNode0093 index offset
+
+noncomputable def literalNode0095 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 232 then
+    if index < 231 then
+      BankLiteralData.Chunks.C0230.entries offset
+    else
+      BankLiteralData.Chunks.C0231.entries offset
+  else
+    if index < 233 then
+      BankLiteralData.Chunks.C0232.entries offset
+    else
+      if index < 234 then
+        BankLiteralData.Chunks.C0233.entries offset
+      else
+        BankLiteralData.Chunks.C0234.entries offset
+
+noncomputable def literalNode0096 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 237 then
+    if index < 236 then
+      BankLiteralData.Chunks.C0235.entries offset
+    else
+      BankLiteralData.Chunks.C0236.entries offset
+  else
+    if index < 238 then
+      BankLiteralData.Chunks.C0237.entries offset
+    else
+      if index < 239 then
+        BankLiteralData.Chunks.C0238.entries offset
+      else
+        BankLiteralData.Chunks.C0239.entries offset
+
+noncomputable def literalNode0094 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 235 then literalNode0095 index offset else literalNode0096 index offset
+
+noncomputable def literalNode0090 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 230 then literalNode0091 index offset else literalNode0094 index offset
+
+noncomputable def literalNode0082 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 220 then literalNode0083 index offset else literalNode0090 index offset
+
+noncomputable def literalNode0066 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 200 then literalNode0067 index offset else literalNode0082 index offset
+
+noncomputable def literalNode0101 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 242 then
+    if index < 241 then
+      BankLiteralData.Chunks.C0240.entries offset
+    else
+      BankLiteralData.Chunks.C0241.entries offset
+  else
+    if index < 243 then
+      BankLiteralData.Chunks.C0242.entries offset
+    else
+      if index < 244 then
+        BankLiteralData.Chunks.C0243.entries offset
+      else
+        BankLiteralData.Chunks.C0244.entries offset
+
+noncomputable def literalNode0102 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 247 then
+    if index < 246 then
+      BankLiteralData.Chunks.C0245.entries offset
+    else
+      BankLiteralData.Chunks.C0246.entries offset
+  else
+    if index < 248 then
+      BankLiteralData.Chunks.C0247.entries offset
+    else
+      if index < 249 then
+        BankLiteralData.Chunks.C0248.entries offset
+      else
+        BankLiteralData.Chunks.C0249.entries offset
+
+noncomputable def literalNode0100 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 245 then literalNode0101 index offset else literalNode0102 index offset
+
+noncomputable def literalNode0104 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 252 then
+    if index < 251 then
+      BankLiteralData.Chunks.C0250.entries offset
+    else
+      BankLiteralData.Chunks.C0251.entries offset
+  else
+    if index < 253 then
+      BankLiteralData.Chunks.C0252.entries offset
+    else
+      if index < 254 then
+        BankLiteralData.Chunks.C0253.entries offset
+      else
+        BankLiteralData.Chunks.C0254.entries offset
+
+noncomputable def literalNode0105 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 257 then
+    if index < 256 then
+      BankLiteralData.Chunks.C0255.entries offset
+    else
+      BankLiteralData.Chunks.C0256.entries offset
+  else
+    if index < 258 then
+      BankLiteralData.Chunks.C0257.entries offset
+    else
+      if index < 259 then
+        BankLiteralData.Chunks.C0258.entries offset
+      else
+        BankLiteralData.Chunks.C0259.entries offset
+
+noncomputable def literalNode0103 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 255 then literalNode0104 index offset else literalNode0105 index offset
+
+noncomputable def literalNode0099 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 250 then literalNode0100 index offset else literalNode0103 index offset
+
+noncomputable def literalNode0108 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 262 then
+    if index < 261 then
+      BankLiteralData.Chunks.C0260.entries offset
+    else
+      BankLiteralData.Chunks.C0261.entries offset
+  else
+    if index < 263 then
+      BankLiteralData.Chunks.C0262.entries offset
+    else
+      if index < 264 then
+        BankLiteralData.Chunks.C0263.entries offset
+      else
+        BankLiteralData.Chunks.C0264.entries offset
+
+noncomputable def literalNode0109 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 267 then
+    if index < 266 then
+      BankLiteralData.Chunks.C0265.entries offset
+    else
+      BankLiteralData.Chunks.C0266.entries offset
+  else
+    if index < 268 then
+      BankLiteralData.Chunks.C0267.entries offset
+    else
+      if index < 269 then
+        BankLiteralData.Chunks.C0268.entries offset
+      else
+        BankLiteralData.Chunks.C0269.entries offset
+
+noncomputable def literalNode0107 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 265 then literalNode0108 index offset else literalNode0109 index offset
+
+noncomputable def literalNode0111 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 272 then
+    if index < 271 then
+      BankLiteralData.Chunks.C0270.entries offset
+    else
+      BankLiteralData.Chunks.C0271.entries offset
+  else
+    if index < 273 then
+      BankLiteralData.Chunks.C0272.entries offset
+    else
+      if index < 274 then
+        BankLiteralData.Chunks.C0273.entries offset
+      else
+        BankLiteralData.Chunks.C0274.entries offset
+
+noncomputable def literalNode0112 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 277 then
+    if index < 276 then
+      BankLiteralData.Chunks.C0275.entries offset
+    else
+      BankLiteralData.Chunks.C0276.entries offset
+  else
+    if index < 278 then
+      BankLiteralData.Chunks.C0277.entries offset
+    else
+      if index < 279 then
+        BankLiteralData.Chunks.C0278.entries offset
+      else
+        BankLiteralData.Chunks.C0279.entries offset
+
+noncomputable def literalNode0110 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 275 then literalNode0111 index offset else literalNode0112 index offset
+
+noncomputable def literalNode0106 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 270 then literalNode0107 index offset else literalNode0110 index offset
+
+noncomputable def literalNode0098 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 260 then literalNode0099 index offset else literalNode0106 index offset
+
+noncomputable def literalNode0116 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 282 then
+    if index < 281 then
+      BankLiteralData.Chunks.C0280.entries offset
+    else
+      BankLiteralData.Chunks.C0281.entries offset
+  else
+    if index < 283 then
+      BankLiteralData.Chunks.C0282.entries offset
+    else
+      if index < 284 then
+        BankLiteralData.Chunks.C0283.entries offset
+      else
+        BankLiteralData.Chunks.C0284.entries offset
+
+noncomputable def literalNode0117 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 287 then
+    if index < 286 then
+      BankLiteralData.Chunks.C0285.entries offset
+    else
+      BankLiteralData.Chunks.C0286.entries offset
+  else
+    if index < 288 then
+      BankLiteralData.Chunks.C0287.entries offset
+    else
+      if index < 289 then
+        BankLiteralData.Chunks.C0288.entries offset
+      else
+        BankLiteralData.Chunks.C0289.entries offset
+
+noncomputable def literalNode0115 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 285 then literalNode0116 index offset else literalNode0117 index offset
+
+noncomputable def literalNode0119 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 292 then
+    if index < 291 then
+      BankLiteralData.Chunks.C0290.entries offset
+    else
+      BankLiteralData.Chunks.C0291.entries offset
+  else
+    if index < 293 then
+      BankLiteralData.Chunks.C0292.entries offset
+    else
+      if index < 294 then
+        BankLiteralData.Chunks.C0293.entries offset
+      else
+        BankLiteralData.Chunks.C0294.entries offset
+
+noncomputable def literalNode0120 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 297 then
+    if index < 296 then
+      BankLiteralData.Chunks.C0295.entries offset
+    else
+      BankLiteralData.Chunks.C0296.entries offset
+  else
+    if index < 298 then
+      BankLiteralData.Chunks.C0297.entries offset
+    else
+      if index < 299 then
+        BankLiteralData.Chunks.C0298.entries offset
+      else
+        BankLiteralData.Chunks.C0299.entries offset
+
+noncomputable def literalNode0118 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 295 then literalNode0119 index offset else literalNode0120 index offset
+
+noncomputable def literalNode0114 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 290 then literalNode0115 index offset else literalNode0118 index offset
+
+noncomputable def literalNode0123 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 302 then
+    if index < 301 then
+      BankLiteralData.Chunks.C0300.entries offset
+    else
+      BankLiteralData.Chunks.C0301.entries offset
+  else
+    if index < 303 then
+      BankLiteralData.Chunks.C0302.entries offset
+    else
+      if index < 304 then
+        BankLiteralData.Chunks.C0303.entries offset
+      else
+        BankLiteralData.Chunks.C0304.entries offset
+
+noncomputable def literalNode0124 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 307 then
+    if index < 306 then
+      BankLiteralData.Chunks.C0305.entries offset
+    else
+      BankLiteralData.Chunks.C0306.entries offset
+  else
+    if index < 308 then
+      BankLiteralData.Chunks.C0307.entries offset
+    else
+      if index < 309 then
+        BankLiteralData.Chunks.C0308.entries offset
+      else
+        BankLiteralData.Chunks.C0309.entries offset
+
+noncomputable def literalNode0122 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 305 then literalNode0123 index offset else literalNode0124 index offset
+
+noncomputable def literalNode0126 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 312 then
+    if index < 311 then
+      BankLiteralData.Chunks.C0310.entries offset
+    else
+      BankLiteralData.Chunks.C0311.entries offset
+  else
+    if index < 313 then
+      BankLiteralData.Chunks.C0312.entries offset
+    else
+      if index < 314 then
+        BankLiteralData.Chunks.C0313.entries offset
+      else
+        BankLiteralData.Chunks.C0314.entries offset
+
+noncomputable def literalNode0127 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 317 then
+    if index < 316 then
+      BankLiteralData.Chunks.C0315.entries offset
+    else
+      BankLiteralData.Chunks.C0316.entries offset
+  else
+    if index < 318 then
+      BankLiteralData.Chunks.C0317.entries offset
+    else
+      if index < 319 then
+        BankLiteralData.Chunks.C0318.entries offset
+      else
+        BankLiteralData.Chunks.C0319.entries offset
+
+noncomputable def literalNode0125 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 315 then literalNode0126 index offset else literalNode0127 index offset
+
+noncomputable def literalNode0121 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 310 then literalNode0122 index offset else literalNode0125 index offset
+
+noncomputable def literalNode0113 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 300 then literalNode0114 index offset else literalNode0121 index offset
+
+noncomputable def literalNode0097 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 280 then literalNode0098 index offset else literalNode0113 index offset
+
+noncomputable def literalNode0065 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 240 then literalNode0066 index offset else literalNode0097 index offset
+
+noncomputable def literalNode0001 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 160 then literalNode0002 index offset else literalNode0065 index offset
+
+noncomputable def literalNode0134 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 322 then
+    if index < 321 then
+      BankLiteralData.Chunks.C0320.entries offset
+    else
+      BankLiteralData.Chunks.C0321.entries offset
+  else
+    if index < 323 then
+      BankLiteralData.Chunks.C0322.entries offset
+    else
+      if index < 324 then
+        BankLiteralData.Chunks.C0323.entries offset
+      else
+        BankLiteralData.Chunks.C0324.entries offset
+
+noncomputable def literalNode0135 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 327 then
+    if index < 326 then
+      BankLiteralData.Chunks.C0325.entries offset
+    else
+      BankLiteralData.Chunks.C0326.entries offset
+  else
+    if index < 328 then
+      BankLiteralData.Chunks.C0327.entries offset
+    else
+      if index < 329 then
+        BankLiteralData.Chunks.C0328.entries offset
+      else
+        BankLiteralData.Chunks.C0329.entries offset
+
+noncomputable def literalNode0133 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 325 then literalNode0134 index offset else literalNode0135 index offset
+
+noncomputable def literalNode0137 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 332 then
+    if index < 331 then
+      BankLiteralData.Chunks.C0330.entries offset
+    else
+      BankLiteralData.Chunks.C0331.entries offset
+  else
+    if index < 333 then
+      BankLiteralData.Chunks.C0332.entries offset
+    else
+      if index < 334 then
+        BankLiteralData.Chunks.C0333.entries offset
+      else
+        BankLiteralData.Chunks.C0334.entries offset
+
+noncomputable def literalNode0138 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 337 then
+    if index < 336 then
+      BankLiteralData.Chunks.C0335.entries offset
+    else
+      BankLiteralData.Chunks.C0336.entries offset
+  else
+    if index < 338 then
+      BankLiteralData.Chunks.C0337.entries offset
+    else
+      if index < 339 then
+        BankLiteralData.Chunks.C0338.entries offset
+      else
+        BankLiteralData.Chunks.C0339.entries offset
+
+noncomputable def literalNode0136 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 335 then literalNode0137 index offset else literalNode0138 index offset
+
+noncomputable def literalNode0132 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 330 then literalNode0133 index offset else literalNode0136 index offset
+
+noncomputable def literalNode0141 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 342 then
+    if index < 341 then
+      BankLiteralData.Chunks.C0340.entries offset
+    else
+      BankLiteralData.Chunks.C0341.entries offset
+  else
+    if index < 343 then
+      BankLiteralData.Chunks.C0342.entries offset
+    else
+      if index < 344 then
+        BankLiteralData.Chunks.C0343.entries offset
+      else
+        BankLiteralData.Chunks.C0344.entries offset
+
+noncomputable def literalNode0142 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 347 then
+    if index < 346 then
+      BankLiteralData.Chunks.C0345.entries offset
+    else
+      BankLiteralData.Chunks.C0346.entries offset
+  else
+    if index < 348 then
+      BankLiteralData.Chunks.C0347.entries offset
+    else
+      if index < 349 then
+        BankLiteralData.Chunks.C0348.entries offset
+      else
+        BankLiteralData.Chunks.C0349.entries offset
+
+noncomputable def literalNode0140 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 345 then literalNode0141 index offset else literalNode0142 index offset
+
+noncomputable def literalNode0144 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 352 then
+    if index < 351 then
+      BankLiteralData.Chunks.C0350.entries offset
+    else
+      BankLiteralData.Chunks.C0351.entries offset
+  else
+    if index < 353 then
+      BankLiteralData.Chunks.C0352.entries offset
+    else
+      if index < 354 then
+        BankLiteralData.Chunks.C0353.entries offset
+      else
+        BankLiteralData.Chunks.C0354.entries offset
+
+noncomputable def literalNode0145 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 357 then
+    if index < 356 then
+      BankLiteralData.Chunks.C0355.entries offset
+    else
+      BankLiteralData.Chunks.C0356.entries offset
+  else
+    if index < 358 then
+      BankLiteralData.Chunks.C0357.entries offset
+    else
+      if index < 359 then
+        BankLiteralData.Chunks.C0358.entries offset
+      else
+        BankLiteralData.Chunks.C0359.entries offset
+
+noncomputable def literalNode0143 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 355 then literalNode0144 index offset else literalNode0145 index offset
+
+noncomputable def literalNode0139 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 350 then literalNode0140 index offset else literalNode0143 index offset
+
+noncomputable def literalNode0131 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 340 then literalNode0132 index offset else literalNode0139 index offset
+
+noncomputable def literalNode0149 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 362 then
+    if index < 361 then
+      BankLiteralData.Chunks.C0360.entries offset
+    else
+      BankLiteralData.Chunks.C0361.entries offset
+  else
+    if index < 363 then
+      BankLiteralData.Chunks.C0362.entries offset
+    else
+      if index < 364 then
+        BankLiteralData.Chunks.C0363.entries offset
+      else
+        BankLiteralData.Chunks.C0364.entries offset
+
+noncomputable def literalNode0150 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 367 then
+    if index < 366 then
+      BankLiteralData.Chunks.C0365.entries offset
+    else
+      BankLiteralData.Chunks.C0366.entries offset
+  else
+    if index < 368 then
+      BankLiteralData.Chunks.C0367.entries offset
+    else
+      if index < 369 then
+        BankLiteralData.Chunks.C0368.entries offset
+      else
+        BankLiteralData.Chunks.C0369.entries offset
+
+noncomputable def literalNode0148 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 365 then literalNode0149 index offset else literalNode0150 index offset
+
+noncomputable def literalNode0152 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 372 then
+    if index < 371 then
+      BankLiteralData.Chunks.C0370.entries offset
+    else
+      BankLiteralData.Chunks.C0371.entries offset
+  else
+    if index < 373 then
+      BankLiteralData.Chunks.C0372.entries offset
+    else
+      if index < 374 then
+        BankLiteralData.Chunks.C0373.entries offset
+      else
+        BankLiteralData.Chunks.C0374.entries offset
+
+noncomputable def literalNode0153 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 377 then
+    if index < 376 then
+      BankLiteralData.Chunks.C0375.entries offset
+    else
+      BankLiteralData.Chunks.C0376.entries offset
+  else
+    if index < 378 then
+      BankLiteralData.Chunks.C0377.entries offset
+    else
+      if index < 379 then
+        BankLiteralData.Chunks.C0378.entries offset
+      else
+        BankLiteralData.Chunks.C0379.entries offset
+
+noncomputable def literalNode0151 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 375 then literalNode0152 index offset else literalNode0153 index offset
+
+noncomputable def literalNode0147 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 370 then literalNode0148 index offset else literalNode0151 index offset
+
+noncomputable def literalNode0156 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 382 then
+    if index < 381 then
+      BankLiteralData.Chunks.C0380.entries offset
+    else
+      BankLiteralData.Chunks.C0381.entries offset
+  else
+    if index < 383 then
+      BankLiteralData.Chunks.C0382.entries offset
+    else
+      if index < 384 then
+        BankLiteralData.Chunks.C0383.entries offset
+      else
+        BankLiteralData.Chunks.C0384.entries offset
+
+noncomputable def literalNode0157 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 387 then
+    if index < 386 then
+      BankLiteralData.Chunks.C0385.entries offset
+    else
+      BankLiteralData.Chunks.C0386.entries offset
+  else
+    if index < 388 then
+      BankLiteralData.Chunks.C0387.entries offset
+    else
+      if index < 389 then
+        BankLiteralData.Chunks.C0388.entries offset
+      else
+        BankLiteralData.Chunks.C0389.entries offset
+
+noncomputable def literalNode0155 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 385 then literalNode0156 index offset else literalNode0157 index offset
+
+noncomputable def literalNode0159 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 392 then
+    if index < 391 then
+      BankLiteralData.Chunks.C0390.entries offset
+    else
+      BankLiteralData.Chunks.C0391.entries offset
+  else
+    if index < 393 then
+      BankLiteralData.Chunks.C0392.entries offset
+    else
+      if index < 394 then
+        BankLiteralData.Chunks.C0393.entries offset
+      else
+        BankLiteralData.Chunks.C0394.entries offset
+
+noncomputable def literalNode0160 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 397 then
+    if index < 396 then
+      BankLiteralData.Chunks.C0395.entries offset
+    else
+      BankLiteralData.Chunks.C0396.entries offset
+  else
+    if index < 398 then
+      BankLiteralData.Chunks.C0397.entries offset
+    else
+      if index < 399 then
+        BankLiteralData.Chunks.C0398.entries offset
+      else
+        BankLiteralData.Chunks.C0399.entries offset
+
+noncomputable def literalNode0158 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 395 then literalNode0159 index offset else literalNode0160 index offset
+
+noncomputable def literalNode0154 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 390 then literalNode0155 index offset else literalNode0158 index offset
+
+noncomputable def literalNode0146 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 380 then literalNode0147 index offset else literalNode0154 index offset
+
+noncomputable def literalNode0130 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 360 then literalNode0131 index offset else literalNode0146 index offset
+
+noncomputable def literalNode0165 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 402 then
+    if index < 401 then
+      BankLiteralData.Chunks.C0400.entries offset
+    else
+      BankLiteralData.Chunks.C0401.entries offset
+  else
+    if index < 403 then
+      BankLiteralData.Chunks.C0402.entries offset
+    else
+      if index < 404 then
+        BankLiteralData.Chunks.C0403.entries offset
+      else
+        BankLiteralData.Chunks.C0404.entries offset
+
+noncomputable def literalNode0166 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 407 then
+    if index < 406 then
+      BankLiteralData.Chunks.C0405.entries offset
+    else
+      BankLiteralData.Chunks.C0406.entries offset
+  else
+    if index < 408 then
+      BankLiteralData.Chunks.C0407.entries offset
+    else
+      if index < 409 then
+        BankLiteralData.Chunks.C0408.entries offset
+      else
+        BankLiteralData.Chunks.C0409.entries offset
+
+noncomputable def literalNode0164 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 405 then literalNode0165 index offset else literalNode0166 index offset
+
+noncomputable def literalNode0168 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 412 then
+    if index < 411 then
+      BankLiteralData.Chunks.C0410.entries offset
+    else
+      BankLiteralData.Chunks.C0411.entries offset
+  else
+    if index < 413 then
+      BankLiteralData.Chunks.C0412.entries offset
+    else
+      if index < 414 then
+        BankLiteralData.Chunks.C0413.entries offset
+      else
+        BankLiteralData.Chunks.C0414.entries offset
+
+noncomputable def literalNode0169 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 417 then
+    if index < 416 then
+      BankLiteralData.Chunks.C0415.entries offset
+    else
+      BankLiteralData.Chunks.C0416.entries offset
+  else
+    if index < 418 then
+      BankLiteralData.Chunks.C0417.entries offset
+    else
+      if index < 419 then
+        BankLiteralData.Chunks.C0418.entries offset
+      else
+        BankLiteralData.Chunks.C0419.entries offset
+
+noncomputable def literalNode0167 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 415 then literalNode0168 index offset else literalNode0169 index offset
+
+noncomputable def literalNode0163 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 410 then literalNode0164 index offset else literalNode0167 index offset
+
+noncomputable def literalNode0172 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 422 then
+    if index < 421 then
+      BankLiteralData.Chunks.C0420.entries offset
+    else
+      BankLiteralData.Chunks.C0421.entries offset
+  else
+    if index < 423 then
+      BankLiteralData.Chunks.C0422.entries offset
+    else
+      if index < 424 then
+        BankLiteralData.Chunks.C0423.entries offset
+      else
+        BankLiteralData.Chunks.C0424.entries offset
+
+noncomputable def literalNode0173 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 427 then
+    if index < 426 then
+      BankLiteralData.Chunks.C0425.entries offset
+    else
+      BankLiteralData.Chunks.C0426.entries offset
+  else
+    if index < 428 then
+      BankLiteralData.Chunks.C0427.entries offset
+    else
+      if index < 429 then
+        BankLiteralData.Chunks.C0428.entries offset
+      else
+        BankLiteralData.Chunks.C0429.entries offset
+
+noncomputable def literalNode0171 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 425 then literalNode0172 index offset else literalNode0173 index offset
+
+noncomputable def literalNode0175 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 432 then
+    if index < 431 then
+      BankLiteralData.Chunks.C0430.entries offset
+    else
+      BankLiteralData.Chunks.C0431.entries offset
+  else
+    if index < 433 then
+      BankLiteralData.Chunks.C0432.entries offset
+    else
+      if index < 434 then
+        BankLiteralData.Chunks.C0433.entries offset
+      else
+        BankLiteralData.Chunks.C0434.entries offset
+
+noncomputable def literalNode0176 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 437 then
+    if index < 436 then
+      BankLiteralData.Chunks.C0435.entries offset
+    else
+      BankLiteralData.Chunks.C0436.entries offset
+  else
+    if index < 438 then
+      BankLiteralData.Chunks.C0437.entries offset
+    else
+      if index < 439 then
+        BankLiteralData.Chunks.C0438.entries offset
+      else
+        BankLiteralData.Chunks.C0439.entries offset
+
+noncomputable def literalNode0174 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 435 then literalNode0175 index offset else literalNode0176 index offset
+
+noncomputable def literalNode0170 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 430 then literalNode0171 index offset else literalNode0174 index offset
+
+noncomputable def literalNode0162 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 420 then literalNode0163 index offset else literalNode0170 index offset
+
+noncomputable def literalNode0180 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 442 then
+    if index < 441 then
+      BankLiteralData.Chunks.C0440.entries offset
+    else
+      BankLiteralData.Chunks.C0441.entries offset
+  else
+    if index < 443 then
+      BankLiteralData.Chunks.C0442.entries offset
+    else
+      if index < 444 then
+        BankLiteralData.Chunks.C0443.entries offset
+      else
+        BankLiteralData.Chunks.C0444.entries offset
+
+noncomputable def literalNode0181 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 447 then
+    if index < 446 then
+      BankLiteralData.Chunks.C0445.entries offset
+    else
+      BankLiteralData.Chunks.C0446.entries offset
+  else
+    if index < 448 then
+      BankLiteralData.Chunks.C0447.entries offset
+    else
+      if index < 449 then
+        BankLiteralData.Chunks.C0448.entries offset
+      else
+        BankLiteralData.Chunks.C0449.entries offset
+
+noncomputable def literalNode0179 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 445 then literalNode0180 index offset else literalNode0181 index offset
+
+noncomputable def literalNode0183 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 452 then
+    if index < 451 then
+      BankLiteralData.Chunks.C0450.entries offset
+    else
+      BankLiteralData.Chunks.C0451.entries offset
+  else
+    if index < 453 then
+      BankLiteralData.Chunks.C0452.entries offset
+    else
+      if index < 454 then
+        BankLiteralData.Chunks.C0453.entries offset
+      else
+        BankLiteralData.Chunks.C0454.entries offset
+
+noncomputable def literalNode0184 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 457 then
+    if index < 456 then
+      BankLiteralData.Chunks.C0455.entries offset
+    else
+      BankLiteralData.Chunks.C0456.entries offset
+  else
+    if index < 458 then
+      BankLiteralData.Chunks.C0457.entries offset
+    else
+      if index < 459 then
+        BankLiteralData.Chunks.C0458.entries offset
+      else
+        BankLiteralData.Chunks.C0459.entries offset
+
+noncomputable def literalNode0182 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 455 then literalNode0183 index offset else literalNode0184 index offset
+
+noncomputable def literalNode0178 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 450 then literalNode0179 index offset else literalNode0182 index offset
+
+noncomputable def literalNode0187 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 462 then
+    if index < 461 then
+      BankLiteralData.Chunks.C0460.entries offset
+    else
+      BankLiteralData.Chunks.C0461.entries offset
+  else
+    if index < 463 then
+      BankLiteralData.Chunks.C0462.entries offset
+    else
+      if index < 464 then
+        BankLiteralData.Chunks.C0463.entries offset
+      else
+        BankLiteralData.Chunks.C0464.entries offset
+
+noncomputable def literalNode0188 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 467 then
+    if index < 466 then
+      BankLiteralData.Chunks.C0465.entries offset
+    else
+      BankLiteralData.Chunks.C0466.entries offset
+  else
+    if index < 468 then
+      BankLiteralData.Chunks.C0467.entries offset
+    else
+      if index < 469 then
+        BankLiteralData.Chunks.C0468.entries offset
+      else
+        BankLiteralData.Chunks.C0469.entries offset
+
+noncomputable def literalNode0186 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 465 then literalNode0187 index offset else literalNode0188 index offset
+
+noncomputable def literalNode0190 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 472 then
+    if index < 471 then
+      BankLiteralData.Chunks.C0470.entries offset
+    else
+      BankLiteralData.Chunks.C0471.entries offset
+  else
+    if index < 473 then
+      BankLiteralData.Chunks.C0472.entries offset
+    else
+      if index < 474 then
+        BankLiteralData.Chunks.C0473.entries offset
+      else
+        BankLiteralData.Chunks.C0474.entries offset
+
+noncomputable def literalNode0191 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 477 then
+    if index < 476 then
+      BankLiteralData.Chunks.C0475.entries offset
+    else
+      BankLiteralData.Chunks.C0476.entries offset
+  else
+    if index < 478 then
+      BankLiteralData.Chunks.C0477.entries offset
+    else
+      if index < 479 then
+        BankLiteralData.Chunks.C0478.entries offset
+      else
+        BankLiteralData.Chunks.C0479.entries offset
+
+noncomputable def literalNode0189 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 475 then literalNode0190 index offset else literalNode0191 index offset
+
+noncomputable def literalNode0185 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 470 then literalNode0186 index offset else literalNode0189 index offset
+
+noncomputable def literalNode0177 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 460 then literalNode0178 index offset else literalNode0185 index offset
+
+noncomputable def literalNode0161 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 440 then literalNode0162 index offset else literalNode0177 index offset
+
+noncomputable def literalNode0129 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 400 then literalNode0130 index offset else literalNode0161 index offset
+
+noncomputable def literalNode0197 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 482 then
+    if index < 481 then
+      BankLiteralData.Chunks.C0480.entries offset
+    else
+      BankLiteralData.Chunks.C0481.entries offset
+  else
+    if index < 483 then
+      BankLiteralData.Chunks.C0482.entries offset
+    else
+      if index < 484 then
+        BankLiteralData.Chunks.C0483.entries offset
+      else
+        BankLiteralData.Chunks.C0484.entries offset
+
+noncomputable def literalNode0198 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 487 then
+    if index < 486 then
+      BankLiteralData.Chunks.C0485.entries offset
+    else
+      BankLiteralData.Chunks.C0486.entries offset
+  else
+    if index < 488 then
+      BankLiteralData.Chunks.C0487.entries offset
+    else
+      if index < 489 then
+        BankLiteralData.Chunks.C0488.entries offset
+      else
+        BankLiteralData.Chunks.C0489.entries offset
+
+noncomputable def literalNode0196 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 485 then literalNode0197 index offset else literalNode0198 index offset
+
+noncomputable def literalNode0200 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 492 then
+    if index < 491 then
+      BankLiteralData.Chunks.C0490.entries offset
+    else
+      BankLiteralData.Chunks.C0491.entries offset
+  else
+    if index < 493 then
+      BankLiteralData.Chunks.C0492.entries offset
+    else
+      if index < 494 then
+        BankLiteralData.Chunks.C0493.entries offset
+      else
+        BankLiteralData.Chunks.C0494.entries offset
+
+noncomputable def literalNode0201 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 497 then
+    if index < 496 then
+      BankLiteralData.Chunks.C0495.entries offset
+    else
+      BankLiteralData.Chunks.C0496.entries offset
+  else
+    if index < 498 then
+      BankLiteralData.Chunks.C0497.entries offset
+    else
+      if index < 499 then
+        BankLiteralData.Chunks.C0498.entries offset
+      else
+        BankLiteralData.Chunks.C0499.entries offset
+
+noncomputable def literalNode0199 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 495 then literalNode0200 index offset else literalNode0201 index offset
+
+noncomputable def literalNode0195 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 490 then literalNode0196 index offset else literalNode0199 index offset
+
+noncomputable def literalNode0204 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 502 then
+    if index < 501 then
+      BankLiteralData.Chunks.C0500.entries offset
+    else
+      BankLiteralData.Chunks.C0501.entries offset
+  else
+    if index < 503 then
+      BankLiteralData.Chunks.C0502.entries offset
+    else
+      if index < 504 then
+        BankLiteralData.Chunks.C0503.entries offset
+      else
+        BankLiteralData.Chunks.C0504.entries offset
+
+noncomputable def literalNode0205 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 507 then
+    if index < 506 then
+      BankLiteralData.Chunks.C0505.entries offset
+    else
+      BankLiteralData.Chunks.C0506.entries offset
+  else
+    if index < 508 then
+      BankLiteralData.Chunks.C0507.entries offset
+    else
+      if index < 509 then
+        BankLiteralData.Chunks.C0508.entries offset
+      else
+        BankLiteralData.Chunks.C0509.entries offset
+
+noncomputable def literalNode0203 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 505 then literalNode0204 index offset else literalNode0205 index offset
+
+noncomputable def literalNode0207 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 512 then
+    if index < 511 then
+      BankLiteralData.Chunks.C0510.entries offset
+    else
+      BankLiteralData.Chunks.C0511.entries offset
+  else
+    if index < 513 then
+      BankLiteralData.Chunks.C0512.entries offset
+    else
+      if index < 514 then
+        BankLiteralData.Chunks.C0513.entries offset
+      else
+        BankLiteralData.Chunks.C0514.entries offset
+
+noncomputable def literalNode0208 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 517 then
+    if index < 516 then
+      BankLiteralData.Chunks.C0515.entries offset
+    else
+      BankLiteralData.Chunks.C0516.entries offset
+  else
+    if index < 518 then
+      BankLiteralData.Chunks.C0517.entries offset
+    else
+      if index < 519 then
+        BankLiteralData.Chunks.C0518.entries offset
+      else
+        BankLiteralData.Chunks.C0519.entries offset
+
+noncomputable def literalNode0206 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 515 then literalNode0207 index offset else literalNode0208 index offset
+
+noncomputable def literalNode0202 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 510 then literalNode0203 index offset else literalNode0206 index offset
+
+noncomputable def literalNode0194 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 500 then literalNode0195 index offset else literalNode0202 index offset
+
+noncomputable def literalNode0212 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 522 then
+    if index < 521 then
+      BankLiteralData.Chunks.C0520.entries offset
+    else
+      BankLiteralData.Chunks.C0521.entries offset
+  else
+    if index < 523 then
+      BankLiteralData.Chunks.C0522.entries offset
+    else
+      if index < 524 then
+        BankLiteralData.Chunks.C0523.entries offset
+      else
+        BankLiteralData.Chunks.C0524.entries offset
+
+noncomputable def literalNode0213 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 527 then
+    if index < 526 then
+      BankLiteralData.Chunks.C0525.entries offset
+    else
+      BankLiteralData.Chunks.C0526.entries offset
+  else
+    if index < 528 then
+      BankLiteralData.Chunks.C0527.entries offset
+    else
+      if index < 529 then
+        BankLiteralData.Chunks.C0528.entries offset
+      else
+        BankLiteralData.Chunks.C0529.entries offset
+
+noncomputable def literalNode0211 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 525 then literalNode0212 index offset else literalNode0213 index offset
+
+noncomputable def literalNode0215 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 532 then
+    if index < 531 then
+      BankLiteralData.Chunks.C0530.entries offset
+    else
+      BankLiteralData.Chunks.C0531.entries offset
+  else
+    if index < 533 then
+      BankLiteralData.Chunks.C0532.entries offset
+    else
+      if index < 534 then
+        BankLiteralData.Chunks.C0533.entries offset
+      else
+        BankLiteralData.Chunks.C0534.entries offset
+
+noncomputable def literalNode0216 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 537 then
+    if index < 536 then
+      BankLiteralData.Chunks.C0535.entries offset
+    else
+      BankLiteralData.Chunks.C0536.entries offset
+  else
+    if index < 538 then
+      BankLiteralData.Chunks.C0537.entries offset
+    else
+      if index < 539 then
+        BankLiteralData.Chunks.C0538.entries offset
+      else
+        BankLiteralData.Chunks.C0539.entries offset
+
+noncomputable def literalNode0214 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 535 then literalNode0215 index offset else literalNode0216 index offset
+
+noncomputable def literalNode0210 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 530 then literalNode0211 index offset else literalNode0214 index offset
+
+noncomputable def literalNode0219 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 542 then
+    if index < 541 then
+      BankLiteralData.Chunks.C0540.entries offset
+    else
+      BankLiteralData.Chunks.C0541.entries offset
+  else
+    if index < 543 then
+      BankLiteralData.Chunks.C0542.entries offset
+    else
+      if index < 544 then
+        BankLiteralData.Chunks.C0543.entries offset
+      else
+        BankLiteralData.Chunks.C0544.entries offset
+
+noncomputable def literalNode0220 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 547 then
+    if index < 546 then
+      BankLiteralData.Chunks.C0545.entries offset
+    else
+      BankLiteralData.Chunks.C0546.entries offset
+  else
+    if index < 548 then
+      BankLiteralData.Chunks.C0547.entries offset
+    else
+      if index < 549 then
+        BankLiteralData.Chunks.C0548.entries offset
+      else
+        BankLiteralData.Chunks.C0549.entries offset
+
+noncomputable def literalNode0218 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 545 then literalNode0219 index offset else literalNode0220 index offset
+
+noncomputable def literalNode0222 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 552 then
+    if index < 551 then
+      BankLiteralData.Chunks.C0550.entries offset
+    else
+      BankLiteralData.Chunks.C0551.entries offset
+  else
+    if index < 553 then
+      BankLiteralData.Chunks.C0552.entries offset
+    else
+      if index < 554 then
+        BankLiteralData.Chunks.C0553.entries offset
+      else
+        BankLiteralData.Chunks.C0554.entries offset
+
+noncomputable def literalNode0223 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 557 then
+    if index < 556 then
+      BankLiteralData.Chunks.C0555.entries offset
+    else
+      BankLiteralData.Chunks.C0556.entries offset
+  else
+    if index < 558 then
+      BankLiteralData.Chunks.C0557.entries offset
+    else
+      if index < 559 then
+        BankLiteralData.Chunks.C0558.entries offset
+      else
+        BankLiteralData.Chunks.C0559.entries offset
+
+noncomputable def literalNode0221 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 555 then literalNode0222 index offset else literalNode0223 index offset
+
+noncomputable def literalNode0217 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 550 then literalNode0218 index offset else literalNode0221 index offset
+
+noncomputable def literalNode0209 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 540 then literalNode0210 index offset else literalNode0217 index offset
+
+noncomputable def literalNode0193 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 520 then literalNode0194 index offset else literalNode0209 index offset
+
+noncomputable def literalNode0228 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 562 then
+    if index < 561 then
+      BankLiteralData.Chunks.C0560.entries offset
+    else
+      BankLiteralData.Chunks.C0561.entries offset
+  else
+    if index < 563 then
+      BankLiteralData.Chunks.C0562.entries offset
+    else
+      if index < 564 then
+        BankLiteralData.Chunks.C0563.entries offset
+      else
+        BankLiteralData.Chunks.C0564.entries offset
+
+noncomputable def literalNode0229 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 567 then
+    if index < 566 then
+      BankLiteralData.Chunks.C0565.entries offset
+    else
+      BankLiteralData.Chunks.C0566.entries offset
+  else
+    if index < 568 then
+      BankLiteralData.Chunks.C0567.entries offset
+    else
+      if index < 569 then
+        BankLiteralData.Chunks.C0568.entries offset
+      else
+        BankLiteralData.Chunks.C0569.entries offset
+
+noncomputable def literalNode0227 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 565 then literalNode0228 index offset else literalNode0229 index offset
+
+noncomputable def literalNode0231 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 572 then
+    if index < 571 then
+      BankLiteralData.Chunks.C0570.entries offset
+    else
+      BankLiteralData.Chunks.C0571.entries offset
+  else
+    if index < 573 then
+      BankLiteralData.Chunks.C0572.entries offset
+    else
+      if index < 574 then
+        BankLiteralData.Chunks.C0573.entries offset
+      else
+        BankLiteralData.Chunks.C0574.entries offset
+
+noncomputable def literalNode0232 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 577 then
+    if index < 576 then
+      BankLiteralData.Chunks.C0575.entries offset
+    else
+      BankLiteralData.Chunks.C0576.entries offset
+  else
+    if index < 578 then
+      BankLiteralData.Chunks.C0577.entries offset
+    else
+      if index < 579 then
+        BankLiteralData.Chunks.C0578.entries offset
+      else
+        BankLiteralData.Chunks.C0579.entries offset
+
+noncomputable def literalNode0230 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 575 then literalNode0231 index offset else literalNode0232 index offset
+
+noncomputable def literalNode0226 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 570 then literalNode0227 index offset else literalNode0230 index offset
+
+noncomputable def literalNode0235 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 582 then
+    if index < 581 then
+      BankLiteralData.Chunks.C0580.entries offset
+    else
+      BankLiteralData.Chunks.C0581.entries offset
+  else
+    if index < 583 then
+      BankLiteralData.Chunks.C0582.entries offset
+    else
+      if index < 584 then
+        BankLiteralData.Chunks.C0583.entries offset
+      else
+        BankLiteralData.Chunks.C0584.entries offset
+
+noncomputable def literalNode0236 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 587 then
+    if index < 586 then
+      BankLiteralData.Chunks.C0585.entries offset
+    else
+      BankLiteralData.Chunks.C0586.entries offset
+  else
+    if index < 588 then
+      BankLiteralData.Chunks.C0587.entries offset
+    else
+      if index < 589 then
+        BankLiteralData.Chunks.C0588.entries offset
+      else
+        BankLiteralData.Chunks.C0589.entries offset
+
+noncomputable def literalNode0234 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 585 then literalNode0235 index offset else literalNode0236 index offset
+
+noncomputable def literalNode0238 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 592 then
+    if index < 591 then
+      BankLiteralData.Chunks.C0590.entries offset
+    else
+      BankLiteralData.Chunks.C0591.entries offset
+  else
+    if index < 593 then
+      BankLiteralData.Chunks.C0592.entries offset
+    else
+      if index < 594 then
+        BankLiteralData.Chunks.C0593.entries offset
+      else
+        BankLiteralData.Chunks.C0594.entries offset
+
+noncomputable def literalNode0239 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 597 then
+    if index < 596 then
+      BankLiteralData.Chunks.C0595.entries offset
+    else
+      BankLiteralData.Chunks.C0596.entries offset
+  else
+    if index < 598 then
+      BankLiteralData.Chunks.C0597.entries offset
+    else
+      if index < 599 then
+        BankLiteralData.Chunks.C0598.entries offset
+      else
+        BankLiteralData.Chunks.C0599.entries offset
+
+noncomputable def literalNode0237 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 595 then literalNode0238 index offset else literalNode0239 index offset
+
+noncomputable def literalNode0233 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 590 then literalNode0234 index offset else literalNode0237 index offset
+
+noncomputable def literalNode0225 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 580 then literalNode0226 index offset else literalNode0233 index offset
+
+noncomputable def literalNode0243 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 602 then
+    if index < 601 then
+      BankLiteralData.Chunks.C0600.entries offset
+    else
+      BankLiteralData.Chunks.C0601.entries offset
+  else
+    if index < 603 then
+      BankLiteralData.Chunks.C0602.entries offset
+    else
+      if index < 604 then
+        BankLiteralData.Chunks.C0603.entries offset
+      else
+        BankLiteralData.Chunks.C0604.entries offset
+
+noncomputable def literalNode0244 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 607 then
+    if index < 606 then
+      BankLiteralData.Chunks.C0605.entries offset
+    else
+      BankLiteralData.Chunks.C0606.entries offset
+  else
+    if index < 608 then
+      BankLiteralData.Chunks.C0607.entries offset
+    else
+      if index < 609 then
+        BankLiteralData.Chunks.C0608.entries offset
+      else
+        BankLiteralData.Chunks.C0609.entries offset
+
+noncomputable def literalNode0242 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 605 then literalNode0243 index offset else literalNode0244 index offset
+
+noncomputable def literalNode0246 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 612 then
+    if index < 611 then
+      BankLiteralData.Chunks.C0610.entries offset
+    else
+      BankLiteralData.Chunks.C0611.entries offset
+  else
+    if index < 613 then
+      BankLiteralData.Chunks.C0612.entries offset
+    else
+      if index < 614 then
+        BankLiteralData.Chunks.C0613.entries offset
+      else
+        BankLiteralData.Chunks.C0614.entries offset
+
+noncomputable def literalNode0247 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 617 then
+    if index < 616 then
+      BankLiteralData.Chunks.C0615.entries offset
+    else
+      BankLiteralData.Chunks.C0616.entries offset
+  else
+    if index < 618 then
+      BankLiteralData.Chunks.C0617.entries offset
+    else
+      if index < 619 then
+        BankLiteralData.Chunks.C0618.entries offset
+      else
+        BankLiteralData.Chunks.C0619.entries offset
+
+noncomputable def literalNode0245 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 615 then literalNode0246 index offset else literalNode0247 index offset
+
+noncomputable def literalNode0241 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 610 then literalNode0242 index offset else literalNode0245 index offset
+
+noncomputable def literalNode0250 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 622 then
+    if index < 621 then
+      BankLiteralData.Chunks.C0620.entries offset
+    else
+      BankLiteralData.Chunks.C0621.entries offset
+  else
+    if index < 623 then
+      BankLiteralData.Chunks.C0622.entries offset
+    else
+      if index < 624 then
+        BankLiteralData.Chunks.C0623.entries offset
+      else
+        BankLiteralData.Chunks.C0624.entries offset
+
+noncomputable def literalNode0251 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 627 then
+    if index < 626 then
+      BankLiteralData.Chunks.C0625.entries offset
+    else
+      BankLiteralData.Chunks.C0626.entries offset
+  else
+    if index < 628 then
+      BankLiteralData.Chunks.C0627.entries offset
+    else
+      if index < 629 then
+        BankLiteralData.Chunks.C0628.entries offset
+      else
+        BankLiteralData.Chunks.C0629.entries offset
+
+noncomputable def literalNode0249 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 625 then literalNode0250 index offset else literalNode0251 index offset
+
+noncomputable def literalNode0253 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 632 then
+    if index < 631 then
+      BankLiteralData.Chunks.C0630.entries offset
+    else
+      BankLiteralData.Chunks.C0631.entries offset
+  else
+    if index < 633 then
+      BankLiteralData.Chunks.C0632.entries offset
+    else
+      if index < 634 then
+        BankLiteralData.Chunks.C0633.entries offset
+      else
+        BankLiteralData.Chunks.C0634.entries offset
+
+noncomputable def literalNode0254 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 638 then
+    if index < 636 then
+      BankLiteralData.Chunks.C0635.entries offset
+    else
+      if index < 637 then
+        BankLiteralData.Chunks.C0636.entries offset
+      else
+        BankLiteralData.Chunks.C0637.entries offset
+  else
+    if index < 639 then
+      BankLiteralData.Chunks.C0638.entries offset
+    else
+      if index < 640 then
+        BankLiteralData.Chunks.C0639.entries offset
+      else
+        BankLiteralData.Chunks.C0640.entries offset
+
+noncomputable def literalNode0252 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 635 then literalNode0253 index offset else literalNode0254 index offset
+
+noncomputable def literalNode0248 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 630 then literalNode0249 index offset else literalNode0252 index offset
+
+noncomputable def literalNode0240 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 620 then literalNode0241 index offset else literalNode0248 index offset
+
+noncomputable def literalNode0224 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 600 then literalNode0225 index offset else literalNode0240 index offset
+
+noncomputable def literalNode0192 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 560 then literalNode0193 index offset else literalNode0224 index offset
+
+noncomputable def literalNode0128 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 480 then literalNode0129 index offset else literalNode0192 index offset
+
+noncomputable def literalNode0000 (index : Nat) (offset : Nat) : BankEntry :=
+  if index < 320 then literalNode0001 index offset else literalNode0128 index offset
+noncomputable def literalKernelBank (side : Fin 2) (i : Fin 17) (j : Fin 81921) : BankEntry :=
+  literalNode0000 (j.val/128) (34*(j.val%128)+17*side.val+i.val)
+end EpsteinPaper.GlobalComparison.Cover

@@ -1,0 +1,28 @@
+{
+  "command": [
+    "gcc",
+    "-O2",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-fPIC",
+    "-shared",
+    "tools/ImportIO.c",
+    "-o",
+    "/home/mjc249/epstein_lean_work_20261210/libepstein_import_io.so"
+  ],
+  "cwd": "/home/mjc249/epstein_lean_20261210",
+  "exit": 0,
+  "seconds": 0.083,
+  "output": "",
+  "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "sourcepath": "tools/ImportIO.c",
+  "source_sha256": "7f66c1a251ed1046eb084f3739cb24813fa278f2b9c6ef2cf665c8d14a4759a1",
+  "binary": "/home/mjc249/epstein_lean_work_20261210/libepstein_import_io.so",
+  "binary_sha256": "6af9800fa61578c1c25c225297c367c2020ad0021e100a15f9835ab3038eb797",
+  "gcc_version": "gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+  "gcc_executable_sha256": "821af3c74506283c179ca413bb33e6b528805a4dd8a5c09df125e5ad560a9e89",
+  "map_count_limit": 65530,
+  "role": "Process-local module import I/O only; Lean uses its own exact read and relocation fallback for small file mappings. Full private/server imports remain selected; no mathematical facts are supplied.",
+  "AI_review": "AI source reviews checked the helper and its Lean import path. One reviewer authored the helper; a separate source reviewer checked the implementation. These are source reviews, not human peer review or a formal verification of the C runtime."
+}

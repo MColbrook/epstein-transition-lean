@@ -1,0 +1,72 @@
+module
+
+public import EpsteinPaper.ReferenceBounds.Asymptotic
+public import EpsteinPaper.GlobalComparison.AnchorMomentData.Raw.DualA40
+
+@[expose] public section
+
+/-! Alternative proof of the unchanged original scalar-anchor bounds. -/
+set_option maxHeartbeats 0
+set_option maxRecDepth 1000000
+set_option autoImplicit false
+open LeanCert.Core LeanCert.Engine EpsteinPaper.Numerics
+open EpsteinPaper.GlobalComparison EpsteinPaper.ReferenceBounds
+namespace EpsteinPaper.ReferenceBounds.AlternativeAnchors.DualA40J00
+def exponent : ℚ := -1
+def rateI : IntervalRat := anchorRateInterval 40
+def E1 : IntervalRat := EpsteinPaper.GlobalComparison.AnchorMomentData.Raw.DualA40.boundary.atOne
+def E16 : IntervalRat := EpsteinPaper.GlobalComparison.AnchorMomentData.Raw.DualA40.boundary.atSixteen
+def P (m : ℕ) : QPoly :=
+  if m < 3 then
+    if m < 1 then
+      ⟨#[(1/1 : ℚ)]⟩
+    else
+      if m < 2 then
+        ⟨#[(-1/1 : ℚ)]⟩
+      else
+        ⟨#[(2/1 : ℚ)]⟩
+  else
+    if m < 5 then
+      if m < 4 then
+        ⟨#[(-6/1 : ℚ)]⟩
+      else
+        ⟨#[(24/1 : ℚ)]⟩
+    else
+      if m < 6 then
+        ⟨#[(-120/1 : ℚ)]⟩
+      else
+        ⟨#[(720/1 : ℚ)]⟩
+def table (m : ℕ) : IntervalRat :=
+  if m < 3 then
+    if m < 1 then
+      ⟨(81198314724532635737448510271400885052545733753291699766650997/115792089237316195423570985008687907853269984665640564039457584007913129639936 : ℚ),(40599220052334060078250409231584303481103913029189378794683459/57896044618658097711785492504343953926634992332820282019728792003956564819968 : ℚ),by decide +kernel⟩
+    else
+      if m < 2 then
+        ⟨(-78835085478839552592558057323055672615595440746578544966810833/115792089237316195423570985008687907853269984665640564039457584007913129639936 : ℚ),(-39415573272857056712592460447813663843952218626553944038368537/57896044618658097711785492504343953926634992332820282019728792003956564819968 : ℚ),by decide +kernel⟩
+      else
+        ⟨(153078121849018938173120306241961451212807182180893338499257513/115792089237316195423570985008687907853269984665640564039457584007913129639936 : ℚ),(153201867082717549619681782476145262441944552995140393839930649/115792089237316195423570985008687907853269984665640564039457584007913129639936 : ℚ),by decide +kernel⟩
+  else
+    if m < 5 then
+      if m < 4 then
+        ⟨(-225209860572470632270506016993575041068125354188435943155830679/57896044618658097711785492504343953926634992332820282019728792003956564819968 : ℚ),(-446532149973898166692807627124560343994391045694025069666352567/115792089237316195423570985008687907853269984665640564039457584007913129639936 : ℚ),by decide +kernel⟩
+      else
+        ⟨(407044846102937466653783706141574870021338066509892056025788607/28948022309329048855892746252171976963317496166410141009864396001978282409984 : ℚ),(875155517362157261181275777562701155613228595374122348242923259/57896044618658097711785492504343953926634992332820282019728792003956564819968 : ℚ),by decide +kernel⟩
+    else
+      if m < 6 then
+        ⟨(-1495420636117546961795461986150270539482320334614967467912102403/14474011154664524427946373126085988481658748083205070504932198000989141204992 : ℚ),(-8126486135012868724439222689380062153245817496815834712112738819/115792089237316195423570985008687907853269984665640564039457584007913129639936 : ℚ),by decide +kernel⟩
+      else
+        ⟨(-30134776835929866629749917822820484523011845654613955741239231105/57896044618658097711785492504343953926634992332820282019728792003956564819968 : ℚ),(30134776835929866629749917822820484523011845654613955741239231105/57896044618658097711785492504343953926634992332820282019728792003956564819968 : ℚ),by decide +kernel⟩
+def bounds : IntervalRat := ⟨(1402484201/2000000000000000000000000 : ℚ),(3506221971/5000000000000000000000000 : ℚ),by decide +kernel⟩
+theorem checked : asymptoticCheck exponent 6 rateI E1 E16 P table = true := by
+  decide +kernel
+theorem initial_checked : (P 0).trim = (logBasis 0).trim := by decide +kernel
+theorem target_checked : intervalIncluded (nonnegativeClip (table 0)) bounds := by decide +kernel
+theorem integral_mem (rate : ℝ) (hrate : rate ∈ rateI) :
+    moment rate exponent (logBasis 0) ∈ bounds := by
+  have hd := EpsteinPaper.GlobalComparison.AnchorMomentData.Raw.DualA40.boundary_valid rate hrate
+  have hi := asymptoticCheck_correct exponent 6 rateI E1 E16 P table checked rate hrate hd.1 hd.2.1
+  rw [moment_eq_of_trim rate exponent (P 0) (logBasis 0) initial_checked] at hi
+  exact mem_of_intervalIncluded target_checked
+    (nonnegativeClip_mem _ _ (reference_basis_moment_nonneg rate exponent 0) hi)
+end EpsteinPaper.ReferenceBounds.AlternativeAnchors.DualA40J00
+#print axioms EpsteinPaper.ReferenceBounds.AlternativeAnchors.DualA40J00.integral_mem

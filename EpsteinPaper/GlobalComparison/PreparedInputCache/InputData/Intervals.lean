@@ -1,0 +1,4 @@
+module
+public import EpsteinPaper.GlobalComparison.PreparedInputCache.InputData.Intervals.C000
+public import EpsteinPaper.GlobalComparison.PreparedInputCache.InputData.Intervals.C001
+public import EpsteinPaper.GlobalComparison.PreparedInputCache.InputData.Intervals.C002

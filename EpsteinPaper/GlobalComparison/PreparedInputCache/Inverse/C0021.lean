@@ -1,0 +1,14 @@
+module
+public import EpsteinPaper.GlobalComparison.PreparedInputCache.Config
+public import EpsteinPaper.GlobalComparison.PreparedInputCache.InputData
+
+@[expose] public section
+open LeanCert.Core LeanCert.Engine EpsteinPaper.Numerics
+namespace EpsteinPaper.GlobalComparison.PreparedInputCache.Inverse.C0021
+def xInterval : IntervalRat := InputData.i0377
+def target : IntervalRat := InputData.i0497
+theorem checked : expressionBoundCheck (.inv (.var 0))
+    (fun i => if i = 0 then xInterval else (IntervalRat.singleton 0)) target EpsteinPaper.GlobalComparison.PreparedInputCache.configuration = true := by
+  decide +kernel
+end EpsteinPaper.GlobalComparison.PreparedInputCache.Inverse.C0021
+#print axioms EpsteinPaper.GlobalComparison.PreparedInputCache.Inverse.C0021.checked
